@@ -230,3 +230,14 @@ footer { border-top: 1px solid var(--line); padding: 30px 20px; text-align: cent
   .case-top { flex-direction: column; }
   .badge { white-space: normal; }
 }
+
+.report-email {
+  margin-top: 18px;
+  font-weight: 700;
+}
+
+.report-email a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
