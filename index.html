@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MESEM Hafıza</title>
+  <meta name="description" content="MESEM kapsamında çalışırken yaşamını yitirdiği kamuya açık kaynaklarda belirtilen çocuklar için kaynaklı hafıza alanı." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">MESEM Hafıza</a>
+    <nav>
+      <a href="#vakalar">Vakalar</a>
+      <a href="#metodoloji">Metodoloji</a>
+      <a href="#bildirim">Bildirim</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow">Açık kaynaklı araştırma ve hafıza taslağı</div>
+      <h1>MESEM kapsamında yaşamını yitiren çocuklar</h1>
+      <p class="lead">Bu site, kamuya açık haberler, hak örgütü raporları ve resmi açıklamalar üzerinden MESEM, çıraklık, staj veya mesleki eğitim ilişkisi belirtilen çocuk ölümlerini kaynaklı biçimde arşivlemek için hazırlanmıştır.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#vakalar">Vakaları gör</a>
+        <a class="btn secondary" href="#metodoloji">Nasıl doğrulanıyor?</a>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Özet sayaçlar">
+      <article>
+        <span>Kayıtlı vaka</span>
+        <strong id="stat-total">-</strong>
+        <small>Site veri tabanındaki kayıt sayısı</small>
+      </article>
+      <article>
+        <span>Kesin / güçlü</span>
+        <strong id="stat-strong">-</strong>
+        <small>MESEM bağlantısı kaynaklarda açık</small>
+      </article>
+      <article>
+        <span>Kontrol gerekli</span>
+        <strong id="stat-review">-</strong>
+        <small>Ek kaynak veya hukuki dil kontrolü gerekir</small>
+      </article>
+      <article>
+        <span>En küçük yaş</span>
+        <strong id="stat-youngest">-</strong>
+        <small>Kaynaklarda belirtilen yaşlara göre</small>
+      </article>
+    </section>
+
+    <section class="notice">
+      <strong>Not:</strong> Bu sayfa resmi veri tabanı değildir. Kayıtlar kamuya açık kaynaklara dayanır. Her kayıt yayınlanmadan önce ikinci kaynak, isim/yaş/tarih kontrolü ve hukuki dil denetiminden geçirilmelidir.
+    </section>
+
+    <section id="vakalar" class="section">
+      <div class="section-head">
+        <div>
+          <h2>Vaka listesi</h2>
+          <p>Her kartta kısa özet bulunur. Detay için karta tıklanabilir; isteyen kullanıcı kaynak bağlantısına gidebilir.</p>
+        </div>
+        <div class="controls">
+          <input id="searchInput" type="search" placeholder="İsim, şehir, sektör ara" />
+          <select id="statusFilter">
+            <option value="all">Tüm durumlar</option>
+            <option value="Kesin / güçlü">Kesin / güçlü</option>
+            <option value="Kontrol gerekli">Kontrol gerekli</option>
+            <option value="Aday kayıt">Aday kayıt</option>
+          </select>
+        </div>
+      </div>
+      <div id="casesList" class="cases-list">Veri yükleniyor...</div>
+    </section>
+
+    <section id="metodoloji" class="section methodology">
+      <h2>Metodoloji ve yayın ilkesi</h2>
+      <div class="method-grid">
+        <article>
+          <h3>Dahil etme kriteri</h3>
+          <p>Kayıt, kamuya açık kaynaklarda MESEM, mesleki eğitim merkezi, çıraklık, staj veya mesleki eğitim ilişkisi belirtilmişse listeye alınır.</p>
+        </article>
+        <article>
+          <h3>Doğrulama derecesi</h3>
+          <p>“Kesin / güçlü” ibaresi, MESEM bağlantısının kaynaklarda açık yazıldığı durumlarda kullanılır. “Kontrol gerekli” ibaresi, ikinci kaynak veya statü netleştirmesi gereken kayıtlarda kullanılır.</p>
+        </article>
+        <article>
+          <h3>Hukuki dil</h3>
+          <p>Şirket, kişi veya kurumlara yönelik kesin suç isnadı yapılmaz. Metinlerde “basına yansıyan bilgilere göre”, “kaynaklarda aktarıldığı üzere” ve “belirtildi” gibi ihtiyatlı ifadeler kullanılır.</p>
+        </article>
+        <article>
+          <h3>Düzeltme hakkı</h3>
+          <p>Eksik veya hatalı bilgi bildirimi için ayrı bir iletişim kanalı tutulmalıdır. Düzeltme talepleri kayıt altına alınmalı ve kaynak karşılaştırmasıyla değerlendirilmelidir.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="bildirim" class="section report-box">
+      <h2>Yeni vaka veya düzeltme bildirimi</h2>
+      <p>Canlı sürümde buraya Google Form, Tally veya özel bir form bağlanabilir. İlk aşamada başvuruları e-posta veya form üzerinden alıp manuel kontrol etmek daha güvenlidir.</p>
+      <a class="btn secondary" href="mailto:ornek@ornek.org?subject=MESEM%20Haf%C4%B1za%20bildirim">E-posta taslağı aç</a>
+    </section>
+  </main>
+
+  <div id="caseModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" data-close="true" aria-label="Kapat">×</button>
+      <div id="modalStatus" class="badge"></div>
+      <h2 id="modalTitle"></h2>
+      <p id="modalMeta" class="modal-meta"></p>
+      <div id="modalBody" class="modal-body"></div>
+      <div id="modalCaution" class="modal-caution"></div>
+      <div id="modalSources" class="modal-sources"></div>
+    </article>
+  </div>
+
+  <footer>
+    Bu prototip yayın verisi değildir. Hukuki ve editoryal kontrol sonrası kullanılmalıdır.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

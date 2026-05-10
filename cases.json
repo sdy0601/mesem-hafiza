@@ -1,0 +1,504 @@
+[
+  {
+    "id": 1,
+    "name": "Mahir Buğra Karagön",
+    "age": 16,
+    "city": "Hatay / İskenderun",
+    "date": "2026-05-01",
+    "sector": "Pastane / yiyecek içecek",
+    "status": "Kesin / güçlü",
+    "shortSummary": "Kaynaklarda, İskenderun MESEM Yiyecek İçecek Hizmetleri öğrencisi olduğu ve staj yaptığı pastanede elektrik akımına kapılarak yaşamını yitirdiği aktarılıyor.",
+    "note": "MESEM bağlantısı kaynaklarda açık. Yaş bilgisi bazı haberlerde 15, bazı haberlerde 16 olarak geçiyor; yayın öncesi resmi kayıtla kontrol önerilir.",
+    "detail": [
+      "Basına yansıyan bilgilere göre Mahir Buğra Karagön, İskenderun’da bir pastanede staj yaptığı sırada elektrik akımına kapıldı ve kaldırıldığı hastanede yaşamını yitirdi.",
+      "Kaynaklarda İskenderun Mesleki Eğitim Merkezi Yiyecek İçecek Hizmetleri bölümünde eğitim gördüğü belirtiliyor. İSİG Meclisi haberinde aile açıklamaları ve çalışma koşullarına ilişkin iddialar da yer alıyor.",
+      "Bu kayıt için anlatımda kesin suç isnadından kaçınılmalı; olayın adli/idari soruşturma süreci ayrıca takip edilmelidir."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi",
+        "url": "https://www.isigmeclisi.org/21645-hayatini-kaybeden-mesem-ogrencisi-mahir-bugra-nin-ailesi-cocugumuzu-m"
+      },
+      {
+        "label": "T24 / AA",
+        "url": "https://t24.com.tr/gundem/1-mayista-cocuk-isci-skandali-mesemli-mahir-elektrik-akimina-kapilarak-hayatini-kaybetti%2C1318701"
+      },
+      {
+        "label": "Yeni Şafak / İHA",
+        "url": "https://www.yenisafak.com/foto-galeri/hayat/staj-yaptigi-pastanede-elektrik-akimina-kapilmisti-16-yasindaki-mahirin-olumunde-korkunc-gercek-ortaya-cikti-4820873"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Engin Tuncay",
+    "age": 17,
+    "city": "Malatya / Yeşilyurt",
+    "date": "2026-04-18",
+    "sector": "İnşaat / tesisat stajı",
+    "status": "Kesin / güçlü",
+    "shortSummary": "Kaynaklarda MESEM öğrencisi olduğu, Malatya’da staj yaptığı inşaatta yüksekten düşerek yaşamını yitirdiği belirtiliyor.",
+    "note": "MESEM bağlantısı İSİG ve Evrensel kaynaklarında açık. Olay ayrıntıları ikinci kaynaklarla uyumlu şekilde kontrol edilmeli.",
+    "detail": [
+      "Basına yansıyan bilgilere göre Engin Tuncay, Malatya’da staj gördüğü inşaatta yüksekten düştü ve yaşamını yitirdi.",
+      "İSİG Meclisi haberinde Engin’in MESEM’de tesisat bölümü öğrencisi olduğu ve bu ölümle birlikte MESEM’lerde çalışırken yaşamını yitiren çocuk sayısının en az 19’a çıktığı belirtiliyor.",
+      "Yayın dilinde “kaynaklara göre” ifadesi korunmalı; işyeri, sorumluluk ve ihmal iddiaları yargı süreciyle birlikte izlenmelidir."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi",
+        "url": "https://www.isigmeclisi.org/21635-is-cinayetinde-olen-mesem-li-engin-i-arkadasi-anlatti-korkuyoruz-cunku"
+      },
+      {
+        "label": "Evrensel",
+        "url": "https://www.evrensel.net/haber/5981708/is-cinayetinde-olen-mesem-li-engin-i-arkadasi-anlatti-korkuyoruz-cunku-can-guvenligimiz-yok"
+      },
+      {
+        "label": "OdaTV",
+        "url": "https://www.odatv.com/guncel/17-yasinda-insaatta-staj-yapiyordu-duserek-hayatini-kaybetti-120143811"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Muhammed Kendirci",
+    "age": 15,
+    "city": "Şanlıurfa / Bozova",
+    "date": "2025-11-19",
+    "sector": "Marangoz atölyesi",
+    "status": "Kesin / güçlü",
+    "shortSummary": "Kaynaklarda MESEM kapsamında çalıştırıldığı marangoz atölyesinde ağır şiddete maruz kaldığı, yoğun bakım sürecinin ardından yaşamını yitirdiği aktarılıyor.",
+    "note": "MESEM bağlantısı birçok kaynakta açık. Olay ağır ceza soruşturması içerebileceği için dil özellikle kontrollü tutulmalı.",
+    "detail": [
+      "Basına yansıyan bilgilere göre Muhammed Kendirci, Bozova’da bir marangoz atölyesinde çalışırken ağır biçimde yaralandı ve hastanedeki tedavisinin ardından yaşamını yitirdi.",
+      "Evrensel ve farklı haber kaynakları, Muhammed’in MESEM kapsamında çalıştırıldığını aktarıyor. Bianet haberinde dosyaya gizlilik kararı getirildiği ve olayla ilgili şüpheli süreçler anlatılıyor.",
+      "Bu kayıtta “öldürüldü”, “işkence” gibi ifadeler kaynaklarda geçse de sitede hukuki risk nedeniyle doğrudan suç isnadı yerine kaynak atıflı ve ihtiyatlı anlatım kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "Evrensel",
+        "url": "https://www.evrensel.net/haber/587640/marangoz-atolyesinde-iskenceye-maruz-birakilmisti-muhammed-cinayeti-ortbas-edilmesin"
+      },
+      {
+        "label": "Bianet",
+        "url": "https://bianet.org/haber/urfa-da-isyerinde-iskenceyle-oldurulen-cocugun-dosyasina-gizlilik-karari-getirildi-313805"
+      },
+      {
+        "label": "Independent Türkçe",
+        "url": "https://www.indyturk.com/node/768352"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Yağız Yıldız",
+    "age": 17,
+    "city": "Karabük",
+    "date": "2025-09-05",
+    "sector": "Demir çelik / staj",
+    "status": "Kesin / güçlü",
+    "shortSummary": "Karabük İl Milli Eğitim Müdürlüğü, Yağız Yıldız’ın Karabük MESEM öğrencisi olduğunu ve KARDEMİR’de staj sırasında geçirdiği iş kazası sonucu vefat ettiğini duyurdu.",
+    "note": "Resmi MEB duyurusu bulunduğu için doğrulama seviyesi güçlü. Olay ayrıntıları için haber kaynakları ayrıca izlenmeli.",
+    "detail": [
+      "Karabük İl Milli Eğitim Müdürlüğü duyurusunda Yağız Yıldız’ın Karabük Mesleki Eğitim Merkezi 11. sınıf öğrencisi olduğu ve KARDEMİR’de staj yaptığı sırada geçirdiği iş kazası nedeniyle vefat ettiği belirtildi.",
+      "Haber kaynaklarında olayın bir makine/devrilme bağlamında gerçekleştiği aktarılıyor. Yayın öncesinde tarih, yaş ve bölüm bilgisi resmi duyuruya göre korunmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "Karabük İl MEM",
+        "url": "https://karabuk.meb.gov.tr/www/ogrencimiz-yagiz-yildiz-vefat-etmistir/icerik/6312/tr"
+      },
+      {
+        "label": "SOL Haber",
+        "url": "https://haber.sol.org.tr/haber/mesemde-bir-olum-daha-17-yasindaki-ogrenci-cinayetinde-hayatini-kaybetti-401061"
+      },
+      {
+        "label": "BirGün",
+        "url": "https://www.birgun.net/haber/kardemir-de-is-cinayeti-17-yasindaki-stajyer-ogrenci-hayatini-kaybetti-651397"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Arda Dirmilli",
+    "age": 17,
+    "city": "Muğla / Fethiye",
+    "date": "2025-08",
+    "sector": "Sıhhi tesisat",
+    "status": "Kontrol gerekli",
+    "shortSummary": "İSİG Meclisi paylaşımında MESEM öğrencisi olduğu ve sıhhi tesisatçının yanında çırak olarak çalıştığı bilgisi yer alıyor.",
+    "note": "MESEM bağlantısı İSİG paylaşımında açık; ancak yayın öncesi ikinci haber kaynağı veya resmi kayıtla desteklenmesi önerilir.",
+    "detail": [
+      "İSİG Meclisi paylaşımında Arda Dirmilli’nin 17 yaşında, MESEM öğrencisi olduğu ve sıhhi tesisatçının yanında çırak olarak çalıştığı belirtiliyor.",
+      "Bu kaydın yayına alınması için yerel haber, okul açıklaması veya başka bir bağımsız kaynakla tarih ve olay ayrıntısı güçlendirilmelidir."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi / Facebook",
+        "url": "https://www.facebook.com/isigmeclisi/posts/arda-dirmilli17-ya%C5%9F%C4%B1nda-mesem-%C3%B6%C4%9Frencisi-s%C4%B1hhi-tesisat%C3%A7%C4%B1n%C4%B1n-yan%C4%B1nda-%C3%A7%C4%B1rak-olarak-/1082205724096950/"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Şerafettin Başarır",
+    "age": 15,
+    "city": "Çanakkale / Lapseki",
+    "date": "2025-05",
+    "sector": "Sanayi / tamirci çırağı",
+    "status": "Kontrol gerekli",
+    "shortSummary": "Kaynaklarda Lapseki’de sanayide çalışan 15 yaşındaki Şerafettin Başarır’ın iş kazası sonrası tedavi gördüğü hastanede yaşamını yitirdiği aktarılıyor.",
+    "note": "Çocuk işçi ölümü kaynaklarda açık. MESEM bağlantısı bazı listelerde geçiyor; ana kartta kontrol gerekli olarak tutulmalı.",
+    "detail": [
+      "Basına yansıyan bilgilere göre Şerafettin Başarır, Çanakkale Lapseki’de çalıştığı işyerinde ağır yaralandı ve yaklaşık 10 günlük tedavinin ardından yaşamını yitirdi.",
+      "Evrensel, SOL Haber ve yerel kaynaklar olayı çocuk işçi ölümü olarak aktarıyor. MESEM bağlantısının ayrıca resmi veya hak örgütü kaydıyla güçlendirilmesi önerilir."
+    ],
+    "sources": [
+      {
+        "label": "Evrensel",
+        "url": "https://www.evrensel.net/haber/552416/2025te-24-cocuk-isci-yasamini-yitirdi-canakkalede-15-yasindaki-serafettin-is-cinayetinde-hayatini-kaybetti"
+      },
+      {
+        "label": "SOL Haber",
+        "url": "https://haber.sol.org.tr/haber/15-yasindaki-serafettin-cinayetinde-hayatini-kaybetti-397989"
+      },
+      {
+        "label": "Pervin Kaplan",
+        "url": "https://www.pervinkaplan.com/detay/4-ayda-24-cocuk-isci-cinayeti/31206"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Arda Silahlı",
+    "age": 17,
+    "city": "Sakarya / Adapazarı",
+    "date": "2025-03",
+    "sector": "Staj yapılan işyeri",
+    "status": "Kontrol gerekli",
+    "shortSummary": "Kaynaklarda meslek lisesi/MESEM-staj bağlamında, Arda Silahlı’nın staj yaptığı işyerinde yaşamına son verdiği aktarılıyor.",
+    "note": "Bu kayıt ölüm nedeni ve psikososyal bağlam nedeniyle hassas. MESEM/meslek lisesi ayrımı ve anlatım dili yayından önce ayrıca kontrol edilmeli.",
+    "detail": [
+      "Basına yansıyan bilgilere göre Arda Silahlı, Sakarya’da staj yaptığı işyerinde yaşamına son verdi.",
+      "Bazı kaynaklar olayı MESEM bağlamında, bazıları meslek lisesi stajı bağlamında aktarıyor. Bu nedenle kayıt “kontrol gerekli” statüsünde tutulmalı ve kesin ifadelerden kaçınılmalıdır.",
+      "Bu kayıt yayınlanırken intihar haberlerinde ayrıntılı yöntem anlatımından kaçınılmalı ve olay sistemsel bağlamla, kaynaklı ve sorumlu bir dille ele alınmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "Evrensel",
+        "url": "https://www.evrensel.net/haber/545503/staj-carki-cocuklari-olduruyor-meslek-liseli-arda-is-yerinde-yasamina-son-verdi"
+      },
+      {
+        "label": "BirGün",
+        "url": "https://www.birgun.net/haber/mesemli-bir-cocuk-yasamdan-koparildi-605463"
+      },
+      {
+        "label": "Halk TV",
+        "url": "https://halktv.com.tr/gundem/17-yasindaki-mesem-ogrencisi-calistigi-is-yerinde-yasamina-son-verdi-919866h"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Muammer Samet Karaoluk",
+    "age": 14,
+    "city": "Manisa / Salihli",
+    "date": "2024-10-23",
+    "sector": "Plastik doğrama atölyesi",
+    "status": "Kesin / güçlü",
+    "shortSummary": "Kaynaklarda MESEM öğrencisi olduğu, plastik doğrama atölyesinde başından vurularak yaşamını yitirdiği aktarılıyor.",
+    "note": "MESEM bağlantısı haberlerde açık. Olayın adli niteliği nedeniyle fail/sorumluluk anlatımı kaynaklara dayalı ve ihtiyatlı olmalı.",
+    "detail": [
+      "Basına yansıyan bilgilere göre Muammer Samet Karaoluk, Manisa Salihli’de gittiği plastik doğrama atölyesinde av tüfeğiyle başından vuruldu ve yaşamını yitirdi.",
+      "Evrensel ve Gazete Duvar haberlerinde Muammer’in MESEM öğrencisi olduğu belirtiliyor. DHA haberinde olayın adli boyutuna ilişkin bilgiler de aktarılıyor."
+    ],
+    "sources": [
+      {
+        "label": "Evrensel",
+        "url": "https://www.evrensel.net/haber/531907/manisada-plastik-atolyesinde-vurulan-mesemli-yasamini-yitirdi"
+      },
+      {
+        "label": "Gazete Duvar",
+        "url": "https://www.gazeteduvar.com.tr/plastik-atolyesinde-basindan-vurulan-mesemli-ogrenci-vefat-etti-haber-1730411"
+      },
+      {
+        "label": "DHA",
+        "url": "https://www.dha.com.tr/gundem/av-tufegiyle-basindan-vurulan-14-yasindaki-muammer-oldu-2522033"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Efe Baran Kazancı",
+    "age": 14,
+    "city": "Zonguldak",
+    "date": "2024-11-21",
+    "sector": "Elektrik / ulaşım sırasında",
+    "status": "Kesin / güçlü",
+    "shortSummary": "Kaynaklarda Zonguldak MESEM öğrencisi olduğu ve yanında çalıştığı elektrik ustasıyla işe giderken yaşanan araç-tren kazasında yaşamını yitirdiği belirtiliyor.",
+    "note": "MESEM bağlantısı kaynaklarda açık. Olayın niteliği nedeniyle iş ile ulaşım bağlantısı ayrı notlanmalı.",
+    "detail": [
+      "Kaynaklarda Efe Baran Kazancı’nın Zonguldak Mesleki Eğitim Merkezi öğrencisi olduğu ve elektrik ustasıyla işe giderken araç-tren çarpışması sonucu yaşamını yitirdiği aktarılıyor.",
+      "Bu kayıt, işyeri içinde değil işe gidiş bağlamında gerçekleştiği için site içinde olay türü ayrıca işaretlenebilir."
+    ],
+    "sources": [
+      {
+        "label": "Sendika.org",
+        "url": "https://sendika.org/2024/11/mesemli-12-cocuk-isci-olumu-14-yasindaki-efe-baran-kazanci-son-yolculuguna-ugurlandi-715323"
+      },
+      {
+        "label": "Emek.org.tr",
+        "url": "https://emek.org.tr/kasim-ayinda-is-cinayetlerinde-164-isci-yasamini-yitirdi.html"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Yunus Emre Küçükuzun",
+    "age": 17,
+    "city": "Konya",
+    "date": "2024-11-05",
+    "sector": "Sanayi / gıda atölyesi",
+    "status": "Kesin / güçlü",
+    "shortSummary": "Kaynaklarda Selçuklu 100. Yıl MESEM 11. sınıf öğrencisi olduğu ve sanayide çalıştığı gıda atölyesinde üzerine platin levha devrilmesi sonucu yaşamını yitirdiği aktarılıyor.",
+    "note": "MESEM bağlantısı İSİG ve haber kaynaklarında açık. Olay ayrıntıları ikinci kaynaklarla kontrol edilmelidir.",
+    "detail": [
+      "İSİG Meclisi paylaşımında Yunus Emre Küçükuzun’un 17 yaşında, Selçuklu 100. Yıl Mesleki Eğitim Merkezi 11. sınıf öğrencisi olduğu belirtiliyor.",
+      "Emek.org.tr haberinde Konya’da sanayide çalıştığı gıda atölyesinde üzerine platin levha devrildiği aktarılıyor."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi / X",
+        "url": "https://x.com/isigmeclisi/status/1856396743761637889"
+      },
+      {
+        "label": "Emek.org.tr",
+        "url": "https://emek.org.tr/kasim-ayinda-is-cinayetlerinde-164-isci-yasamini-yitirdi.html"
+      },
+      {
+        "label": "Evrensel / Pınar Öğünç",
+        "url": "https://www.evrensel.net/yazi/95900/hep-is-yunus-emreler-din-ve-motor"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Alperen Uygun",
+    "age": 16,
+    "city": "Mersin / Anamur",
+    "date": "2025-11",
+    "sector": "İnşaat",
+    "status": "Kesin / güçlü",
+    "shortSummary": "Kaynaklarda Rüştü Kazım Yücelen MESEM öğrencisi olduğu ve inşaatta asansör boşluğuna düşerek yaşamını yitirdiği aktarılıyor.",
+    "note": "MESEM bağlantısı kaynakta açık; olay ayrıntıları ikinci kaynakla güçlendirilmeli.",
+    "detail": [
+      "Kaynaklarda Rüştü Kazım Yücelen MESEM öğrencisi olduğu ve inşaatta asansör boşluğuna düşerek yaşamını yitirdiği aktarılıyor.",
+      "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
+      "Kesin suç isnadı içeren ifadelerden kaçınılmalı; anlatım “basına yansıyan bilgilere göre” çerçevesinde tutulmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "Sendika.org",
+        "url": "https://sendika.org/2025/11/2025in-78-cocuk-isci-olumu-16-yasindaki-alperen-mesem-projesi-kapsaminda-yasamini-yitirdi-737119"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Eren Dağ",
+    "age": 16,
+    "city": "Konya / Karapınar",
+    "date": "2024-07",
+    "sector": "Sondaj",
+    "status": "Kontrol gerekli",
+    "shortSummary": "Kaynaklarda MESEM kapsamında olduğu ve sondaj çalışması sırasında elektrik akımına kapılarak yaşamını yitirdiği aktarılıyor.",
+    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "detail": [
+      "Kaynaklarda MESEM kapsamında olduğu ve sondaj çalışması sırasında elektrik akımına kapılarak yaşamını yitirdiği aktarılıyor.",
+      "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
+      "Kesin suç isnadı içeren ifadelerden kaçınılmalı; anlatım “basına yansıyan bilgilere göre” çerçevesinde tutulmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi",
+        "url": "https://www.isigmeclisi.org/21103-mesem-de-biten-hayatlar-alperen-arda-eren-erol-can-ulas-murat-can-alpere"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Alperen Kocayavuz",
+    "age": 15,
+    "city": "Ankara",
+    "date": "2024-07",
+    "sector": "İnşaat",
+    "status": "Kontrol gerekli",
+    "shortSummary": "Kaynaklarda MESEM kapsamında çalışırken inşaatta asansör boşluğuna düşerek yaşamını yitirdiği belirtiliyor.",
+    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "detail": [
+      "Kaynaklarda MESEM kapsamında çalışırken inşaatta asansör boşluğuna düşerek yaşamını yitirdiği belirtiliyor.",
+      "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
+      "Kesin suç isnadı içeren ifadelerden kaçınılmalı; anlatım “basına yansıyan bilgilere göre” çerçevesinde tutulmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi",
+        "url": "https://www.isigmeclisi.org/21103-mesem-de-biten-hayatlar-alperen-arda-eren-erol-can-ulas-murat-can-alpere"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Alperen Enes Ural",
+    "age": 17,
+    "city": "Manisa / Soma",
+    "date": "2024-05",
+    "sector": "Doğalgaz tesisatı",
+    "status": "Kontrol gerekli",
+    "shortSummary": "Kaynaklarda MESEM kapsamında çalışırken doğalgaz borusu döşeme işi sırasında düşerek yaşamını yitirdiği aktarılıyor.",
+    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "detail": [
+      "Kaynaklarda MESEM kapsamında çalışırken doğalgaz borusu döşeme işi sırasında düşerek yaşamını yitirdiği aktarılıyor.",
+      "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
+      "Kesin suç isnadı içeren ifadelerden kaçınılmalı; anlatım “basına yansıyan bilgilere göre” çerçevesinde tutulmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi",
+        "url": "https://www.isigmeclisi.org/21103-mesem-de-biten-hayatlar-alperen-arda-eren-erol-can-ulas-murat-can-alpere"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Murat Can Eryılmaz",
+    "age": 17,
+    "city": "Kilis",
+    "date": "2024-02",
+    "sector": "İnşaat",
+    "status": "Kontrol gerekli",
+    "shortSummary": "Kaynaklarda MESEM kapsamında çalışırken inşaatta yüksekten düşerek yaşamını yitirdiği aktarılıyor.",
+    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "detail": [
+      "Kaynaklarda MESEM kapsamında çalışırken inşaatta yüksekten düşerek yaşamını yitirdiği aktarılıyor.",
+      "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
+      "Kesin suç isnadı içeren ifadelerden kaçınılmalı; anlatım “basına yansıyan bilgilere göre” çerçevesinde tutulmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi",
+        "url": "https://www.isigmeclisi.org/21103-mesem-de-biten-hayatlar-alperen-arda-eren-erol-can-ulas-murat-can-alpere"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Arda Tonbul",
+    "age": 14,
+    "city": "İstanbul / Büyükçekmece",
+    "date": "2024-01",
+    "sector": "Metal / sac büküm",
+    "status": "Kesin / güçlü",
+    "shortSummary": "Kaynaklarda MESEM öğrencisi olduğu ve sac büküm makinesine sıkıştıktan sonra yaşamını yitirdiği aktarılıyor.",
+    "note": "MESEM bağlantısı güçlü; isim yazımı bazı kaynaklarda Tonbul/Tombul şeklinde geçebilir, yayın öncesi kontrol edilmeli.",
+    "detail": [
+      "Kaynaklarda MESEM öğrencisi olduğu ve sac büküm makinesine sıkıştıktan sonra yaşamını yitirdiği aktarılıyor.",
+      "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
+      "Kesin suç isnadı içeren ifadelerden kaçınılmalı; anlatım “basına yansıyan bilgilere göre” çerçevesinde tutulmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "Bianet",
+        "url": "https://bianet.org/haber/bakan-yusuf-tekin-mesemlerdeki-olumlerden-bihaber-299848"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Erol Can Yavuz",
+    "age": 15,
+    "city": "Kütahya",
+    "date": "2024-01",
+    "sector": "Mobilya atölyesi",
+    "status": "Kontrol gerekli",
+    "shortSummary": "Kaynaklarda MESEM kapsamında mobilya atölyesinde çalışırken üzerine suntaların devrilmesi sonucu yaşamını yitirdiği aktarılıyor.",
+    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "detail": [
+      "Kaynaklarda MESEM kapsamında mobilya atölyesinde çalışırken üzerine suntaların devrilmesi sonucu yaşamını yitirdiği aktarılıyor.",
+      "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
+      "Kesin suç isnadı içeren ifadelerden kaçınılmalı; anlatım “basına yansıyan bilgilere göre” çerçevesinde tutulmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi",
+        "url": "https://www.isigmeclisi.org/21103-mesem-de-biten-hayatlar-alperen-arda-eren-erol-can-ulas-murat-can-alpere"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Ömer Çakar",
+    "age": 17,
+    "city": "Diyarbakır",
+    "date": "2023-12",
+    "sector": "Klima tesisatı",
+    "status": "Kesin / güçlü",
+    "shortSummary": "Kaynaklarda MESEM kapsamında klima tesisatı işi sırasında çatıdan düşerek yaşamını yitirdiği aktarılıyor.",
+    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "detail": [
+      "Kaynaklarda MESEM kapsamında klima tesisatı işi sırasında çatıdan düşerek yaşamını yitirdiği aktarılıyor.",
+      "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
+      "Kesin suç isnadı içeren ifadelerden kaçınılmalı; anlatım “basına yansıyan bilgilere göre” çerçevesinde tutulmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "Bianet",
+        "url": "https://bianet.org/haber/bakan-yusuf-tekin-mesemlerdeki-olumlerden-bihaber-299848"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Ulaş Dumlu",
+    "age": 17,
+    "city": "Konya / Ereğli",
+    "date": "2023-12",
+    "sector": "Elektrik",
+    "status": "Kontrol gerekli",
+    "shortSummary": "Kaynaklarda MESEM kapsamında elektrik işi sırasında elektrik direğinden arıtma havuzuna düşerek yaşamını yitirdiği aktarılıyor.",
+    "note": "MESEM bağlantısı kaynaklarda güçlü; ikinci kaynak kontrolü önerilir.",
+    "detail": [
+      "Kaynaklarda MESEM kapsamında elektrik işi sırasında elektrik direğinden arıtma havuzuna düşerek yaşamını yitirdiği aktarılıyor.",
+      "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
+      "Kesin suç isnadı içeren ifadelerden kaçınılmalı; anlatım “basına yansıyan bilgilere göre” çerçevesinde tutulmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi",
+        "url": "https://www.isigmeclisi.org/21103-mesem-de-biten-hayatlar-alperen-arda-eren-erol-can-ulas-murat-can-alpere"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Zekai Dikici",
+    "age": 16,
+    "city": "Manisa / Alaşehir",
+    "date": "2023-09",
+    "sector": "İnşaat / elektrik tesisatı",
+    "status": "Kesin / güçlü",
+    "shortSummary": "Kaynaklarda MESEM kapsamında inşaatta elektrik tesisatı işi sırasında yüksekten düşerek yaşamını yitirdiği aktarılıyor.",
+    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "detail": [
+      "Kaynaklarda MESEM kapsamında inşaatta elektrik tesisatı işi sırasında yüksekten düşerek yaşamını yitirdiği aktarılıyor.",
+      "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
+      "Kesin suç isnadı içeren ifadelerden kaçınılmalı; anlatım “basına yansıyan bilgilere göre” çerçevesinde tutulmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "Bianet",
+        "url": "https://bianet.org/haber/bakan-yusuf-tekin-mesemlerdeki-olumlerden-bihaber-299848"
+      }
+    ]
+  }
+]
