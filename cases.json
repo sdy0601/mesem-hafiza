@@ -8,7 +8,7 @@
     "sector": "Pastane / yiyecek içecek",
     "status": "Kesin / güçlü",
     "shortSummary": "Kaynaklarda, İskenderun MESEM Yiyecek İçecek Hizmetleri öğrencisi olduğu ve staj yaptığı pastanede elektrik akımına kapılarak yaşamını yitirdiği aktarılıyor.",
-    "note": "MESEM bağlantısı kaynaklarda açık. Yaş bilgisi bazı haberlerde 15, bazı haberlerde 16 olarak geçiyor; yayın öncesi resmi kayıtla kontrol önerilir.",
+    "note": "MESEM bağlantısı kaynaklarda açık biçimde yer alıyor. Yaş bilgisi bazı haberlerde 15, bazı haberlerde 16 olarak geçtiği için kayıt bu notla birlikte tutuluyor.",
     "detail": [
       "Basına yansıyan bilgilere göre Mahir Buğra Karagön, İskenderun’da bir pastanede staj yaptığı sırada elektrik akımına kapıldı ve kaldırıldığı hastanede yaşamını yitirdi.",
       "Kaynaklarda İskenderun Mesleki Eğitim Merkezi Yiyecek İçecek Hizmetleri bölümünde eğitim gördüğü belirtiliyor. İSİG Meclisi haberinde aile açıklamaları ve çalışma koşullarına ilişkin iddialar da yer alıyor.",
@@ -38,7 +38,7 @@
     "sector": "İnşaat / tesisat stajı",
     "status": "Kesin / güçlü",
     "shortSummary": "Kaynaklarda MESEM öğrencisi olduğu, Malatya’da staj yaptığı inşaatta yüksekten düşerek yaşamını yitirdiği belirtiliyor.",
-    "note": "MESEM bağlantısı İSİG ve Evrensel kaynaklarında açık. Olay ayrıntıları ikinci kaynaklarla uyumlu şekilde kontrol edilmeli.",
+    "note": "MESEM bağlantısı İSİG ve Evrensel kaynaklarında açık biçimde yer alıyor. Olay ayrıntıları kamuya açık kaynaklarda aktarılan bilgilerle sınırlı tutulmuştur.",
     "detail": [
       "Basına yansıyan bilgilere göre Engin Tuncay, Malatya’da staj gördüğü inşaatta yüksekten düştü ve yaşamını yitirdi.",
       "İSİG Meclisi haberinde Engin’in MESEM’de tesisat bölümü öğrencisi olduğu ve bu ölümle birlikte MESEM’lerde çalışırken yaşamını yitiren çocuk sayısının en az 19’a çıktığı belirtiliyor.",
@@ -68,7 +68,7 @@
     "sector": "Marangoz atölyesi",
     "status": "Kesin / güçlü",
     "shortSummary": "Kaynaklarda MESEM kapsamında çalıştırıldığı marangoz atölyesinde ağır şiddete maruz kaldığı, yoğun bakım sürecinin ardından yaşamını yitirdiği aktarılıyor.",
-    "note": "MESEM bağlantısı birçok kaynakta açık. Olay ağır ceza soruşturması içerebileceği için dil özellikle kontrollü tutulmalı.",
+    "note": "MESEM bağlantısı birden fazla kaynakta yer alıyor. Olayın adli niteliği nedeniyle metin, yalnızca kaynaklarda aktarılan bilgilerle sınırlı tutulmuştur.",
     "detail": [
       "Basına yansıyan bilgilere göre Muhammed Kendirci, Bozova’da bir marangoz atölyesinde çalışırken ağır biçimde yaralandı ve hastanedeki tedavisinin ardından yaşamını yitirdi.",
       "Evrensel ve farklı haber kaynakları, Muhammed’in MESEM kapsamında çalıştırıldığını aktarıyor. Bianet haberinde dosyaya gizlilik kararı getirildiği ve olayla ilgili şüpheli süreçler anlatılıyor.",
@@ -98,7 +98,7 @@
     "sector": "Demir çelik / staj",
     "status": "Kesin / güçlü",
     "shortSummary": "Karabük İl Milli Eğitim Müdürlüğü, Yağız Yıldız’ın Karabük MESEM öğrencisi olduğunu ve KARDEMİR’de staj sırasında geçirdiği iş kazası sonucu vefat ettiğini duyurdu.",
-    "note": "Resmi MEB duyurusu bulunduğu için doğrulama seviyesi güçlü. Olay ayrıntıları için haber kaynakları ayrıca izlenmeli.",
+    "note": "MESEM bağlantısı resmi MEB duyurusu ve haber kaynaklarında yer aldığı için doğrulama seviyesi güçlü kabul edilmiştir.",
     "detail": [
       "Karabük İl Milli Eğitim Müdürlüğü duyurusunda Yağız Yıldız’ın Karabük Mesleki Eğitim Merkezi 11. sınıf öğrencisi olduğu ve KARDEMİR’de staj yaptığı sırada geçirdiği iş kazası nedeniyle vefat ettiği belirtildi.",
       "Haber kaynaklarında olayın bir makine/devrilme bağlamında gerçekleştiği aktarılıyor. Yayın öncesinde tarih, yaş ve bölüm bilgisi resmi duyuruya göre korunmalıdır."
@@ -127,7 +127,7 @@
     "sector": "Sıhhi tesisat",
     "status": "Kontrol gerekli",
     "shortSummary": "İSİG Meclisi paylaşımında MESEM öğrencisi olduğu ve sıhhi tesisatçının yanında çırak olarak çalıştığı bilgisi yer alıyor.",
-    "note": "MESEM bağlantısı İSİG paylaşımında açık; ancak yayın öncesi ikinci haber kaynağı veya resmi kayıtla desteklenmesi önerilir.",
+    "note": "MESEM bağlantısı İSİG kaynaklarında geçiyor. Kayıt, ek kaynaklarla güçlendirilmeye açık olarak tutulmaktadır.",
     "detail": [
       "İSİG Meclisi paylaşımında Arda Dirmilli’nin 17 yaşında, MESEM öğrencisi olduğu ve sıhhi tesisatçının yanında çırak olarak çalıştığı belirtiliyor.",
       "Bu kaydın yayına alınması için yerel haber, okul açıklaması veya başka bir bağımsız kaynakla tarih ve olay ayrıntısı güçlendirilmelidir."
@@ -148,7 +148,7 @@
     "sector": "Sanayi / tamirci çırağı",
     "status": "Kontrol gerekli",
     "shortSummary": "Kaynaklarda Lapseki’de sanayide çalışan 15 yaşındaki Şerafettin Başarır’ın iş kazası sonrası tedavi gördüğü hastanede yaşamını yitirdiği aktarılıyor.",
-    "note": "Çocuk işçi ölümü kaynaklarda açık. MESEM bağlantısı bazı listelerde geçiyor; ana kartta kontrol gerekli olarak tutulmalı.",
+    "note": "Çocuk işçi ölümü kaynaklarda yer alıyor. MESEM bağlantısı bazı listelerde geçtiği için kayıt kontrol gerekli notuyla tutulmaktadır.",
     "detail": [
       "Basına yansıyan bilgilere göre Şerafettin Başarır, Çanakkale Lapseki’de çalıştığı işyerinde ağır yaralandı ve yaklaşık 10 günlük tedavinin ardından yaşamını yitirdi.",
       "Evrensel, SOL Haber ve yerel kaynaklar olayı çocuk işçi ölümü olarak aktarıyor. MESEM bağlantısının ayrıca resmi veya hak örgütü kaydıyla güçlendirilmesi önerilir."
@@ -177,7 +177,7 @@
     "sector": "Staj yapılan işyeri",
     "status": "Kontrol gerekli",
     "shortSummary": "Kaynaklarda meslek lisesi/MESEM-staj bağlamında, Arda Silahlı’nın staj yaptığı işyerinde yaşamına son verdiği aktarılıyor.",
-    "note": "Bu kayıt ölüm nedeni ve psikososyal bağlam nedeniyle hassas. MESEM/meslek lisesi ayrımı ve anlatım dili yayından önce ayrıca kontrol edilmeli.",
+    "note": "Bu kayıt ölüm nedeni ve psikososyal bağlam nedeniyle hassastır. MESEM/meslek lisesi bağlantısı ve anlatım dili ihtiyatlı tutulmuştur.",
     "detail": [
       "Basına yansıyan bilgilere göre Arda Silahlı, Sakarya’da staj yaptığı işyerinde yaşamına son verdi.",
       "Bazı kaynaklar olayı MESEM bağlamında, bazıları meslek lisesi stajı bağlamında aktarıyor. Bu nedenle kayıt “kontrol gerekli” statüsünde tutulmalı ve kesin ifadelerden kaçınılmalıdır.",
@@ -207,7 +207,7 @@
     "sector": "Plastik doğrama atölyesi",
     "status": "Kesin / güçlü",
     "shortSummary": "Kaynaklarda MESEM öğrencisi olduğu, plastik doğrama atölyesinde başından vurularak yaşamını yitirdiği aktarılıyor.",
-    "note": "MESEM bağlantısı haberlerde açık. Olayın adli niteliği nedeniyle fail/sorumluluk anlatımı kaynaklara dayalı ve ihtiyatlı olmalı.",
+    "note": "MESEM bağlantısı haberlerde açık biçimde yer alıyor. Olayın adli niteliği nedeniyle fail veya sorumluluk anlatımı kaynaklarla sınırlı tutulmuştur.",
     "detail": [
       "Basına yansıyan bilgilere göre Muammer Samet Karaoluk, Manisa Salihli’de gittiği plastik doğrama atölyesinde av tüfeğiyle başından vuruldu ve yaşamını yitirdi.",
       "Evrensel ve Gazete Duvar haberlerinde Muammer’in MESEM öğrencisi olduğu belirtiliyor. DHA haberinde olayın adli boyutuna ilişkin bilgiler de aktarılıyor."
@@ -236,7 +236,7 @@
     "sector": "Elektrik / ulaşım sırasında",
     "status": "Kesin / güçlü",
     "shortSummary": "Kaynaklarda Zonguldak MESEM öğrencisi olduğu ve yanında çalıştığı elektrik ustasıyla işe giderken yaşanan araç-tren kazasında yaşamını yitirdiği belirtiliyor.",
-    "note": "MESEM bağlantısı kaynaklarda açık. Olayın niteliği nedeniyle iş ile ulaşım bağlantısı ayrı notlanmalı.",
+    "note": "MESEM bağlantısı kaynaklarda açık biçimde yer alıyor. Olayın iş/ulaşım bağlantısı kaynaklarda aktarılan bilgilerle sınırlı biçimde verilmiştir.",
     "detail": [
       "Kaynaklarda Efe Baran Kazancı’nın Zonguldak Mesleki Eğitim Merkezi öğrencisi olduğu ve elektrik ustasıyla işe giderken araç-tren çarpışması sonucu yaşamını yitirdiği aktarılıyor.",
       "Bu kayıt, işyeri içinde değil işe gidiş bağlamında gerçekleştiği için site içinde olay türü ayrıca işaretlenebilir."
@@ -261,7 +261,7 @@
     "sector": "Sanayi / gıda atölyesi",
     "status": "Kesin / güçlü",
     "shortSummary": "Kaynaklarda Selçuklu 100. Yıl MESEM 11. sınıf öğrencisi olduğu ve sanayide çalıştığı gıda atölyesinde üzerine platin levha devrilmesi sonucu yaşamını yitirdiği aktarılıyor.",
-    "note": "MESEM bağlantısı İSİG ve haber kaynaklarında açık. Olay ayrıntıları ikinci kaynaklarla kontrol edilmelidir.",
+    "note": "MESEM bağlantısı İSİG ve haber kaynaklarında yer alıyor. Olay ayrıntıları kamuya açık kaynaklarla sınırlı tutulmuştur.",
     "detail": [
       "İSİG Meclisi paylaşımında Yunus Emre Küçükuzun’un 17 yaşında, Selçuklu 100. Yıl Mesleki Eğitim Merkezi 11. sınıf öğrencisi olduğu belirtiliyor.",
       "Emek.org.tr haberinde Konya’da sanayide çalıştığı gıda atölyesinde üzerine platin levha devrildiği aktarılıyor."
@@ -290,7 +290,7 @@
     "sector": "İnşaat",
     "status": "Kesin / güçlü",
     "shortSummary": "Kaynaklarda Rüştü Kazım Yücelen MESEM öğrencisi olduğu ve inşaatta asansör boşluğuna düşerek yaşamını yitirdiği aktarılıyor.",
-    "note": "MESEM bağlantısı kaynakta açık; olay ayrıntıları ikinci kaynakla güçlendirilmeli.",
+    "note": "MESEM bağlantısı kaynaklarda açık biçimde yer alıyor. Olay ayrıntıları kamuya açık kaynaklarda aktarılan bilgilerle sınırlı tutulmuştur.",
     "detail": [
       "Kaynaklarda Rüştü Kazım Yücelen MESEM öğrencisi olduğu ve inşaatta asansör boşluğuna düşerek yaşamını yitirdiği aktarılıyor.",
       "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
@@ -312,7 +312,7 @@
     "sector": "Sondaj",
     "status": "Kontrol gerekli",
     "shortSummary": "Kaynaklarda MESEM kapsamında olduğu ve sondaj çalışması sırasında elektrik akımına kapılarak yaşamını yitirdiği aktarılıyor.",
-    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "note": "2023-2024 dönemine ilişkin MESEM ölümleri listelerinde yer alıyor. Kayıt ek kaynaklarla güçlendirilmeye açık olarak tutulmaktadır.",
     "detail": [
       "Kaynaklarda MESEM kapsamında olduğu ve sondaj çalışması sırasında elektrik akımına kapılarak yaşamını yitirdiği aktarılıyor.",
       "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
@@ -334,7 +334,7 @@
     "sector": "İnşaat",
     "status": "Kontrol gerekli",
     "shortSummary": "Kaynaklarda MESEM kapsamında çalışırken inşaatta asansör boşluğuna düşerek yaşamını yitirdiği belirtiliyor.",
-    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "note": "2023-2024 dönemine ilişkin MESEM ölümleri listelerinde yer alıyor. Kayıt ek kaynaklarla güçlendirilmeye açık olarak tutulmaktadır.",
     "detail": [
       "Kaynaklarda MESEM kapsamında çalışırken inşaatta asansör boşluğuna düşerek yaşamını yitirdiği belirtiliyor.",
       "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
@@ -356,7 +356,7 @@
     "sector": "Doğalgaz tesisatı",
     "status": "Kontrol gerekli",
     "shortSummary": "Kaynaklarda MESEM kapsamında çalışırken doğalgaz borusu döşeme işi sırasında düşerek yaşamını yitirdiği aktarılıyor.",
-    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "note": "2023-2024 dönemine ilişkin MESEM ölümleri listelerinde yer alıyor. Kayıt ek kaynaklarla güçlendirilmeye açık olarak tutulmaktadır.",
     "detail": [
       "Kaynaklarda MESEM kapsamında çalışırken doğalgaz borusu döşeme işi sırasında düşerek yaşamını yitirdiği aktarılıyor.",
       "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
@@ -378,7 +378,7 @@
     "sector": "İnşaat",
     "status": "Kontrol gerekli",
     "shortSummary": "Kaynaklarda MESEM kapsamında çalışırken inşaatta yüksekten düşerek yaşamını yitirdiği aktarılıyor.",
-    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "note": "2023-2024 dönemine ilişkin MESEM ölümleri listelerinde yer alıyor. Kayıt ek kaynaklarla güçlendirilmeye açık olarak tutulmaktadır.",
     "detail": [
       "Kaynaklarda MESEM kapsamında çalışırken inşaatta yüksekten düşerek yaşamını yitirdiği aktarılıyor.",
       "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
@@ -400,7 +400,7 @@
     "sector": "Metal / sac büküm",
     "status": "Kesin / güçlü",
     "shortSummary": "Kaynaklarda MESEM öğrencisi olduğu ve sac büküm makinesine sıkıştıktan sonra yaşamını yitirdiği aktarılıyor.",
-    "note": "MESEM bağlantısı güçlü; isim yazımı bazı kaynaklarda Tonbul/Tombul şeklinde geçebilir, yayın öncesi kontrol edilmeli.",
+    "note": "MESEM bağlantısı kaynaklarda güçlü biçimde yer alıyor. İsim yazımı bazı kaynaklarda Tonbul/Tombul şeklinde geçebildiği için kayıt bu notla birlikte tutuluyor.",
     "detail": [
       "Kaynaklarda MESEM öğrencisi olduğu ve sac büküm makinesine sıkıştıktan sonra yaşamını yitirdiği aktarılıyor.",
       "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
@@ -422,7 +422,7 @@
     "sector": "Mobilya atölyesi",
     "status": "Kontrol gerekli",
     "shortSummary": "Kaynaklarda MESEM kapsamında mobilya atölyesinde çalışırken üzerine suntaların devrilmesi sonucu yaşamını yitirdiği aktarılıyor.",
-    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "note": "2023-2024 dönemine ilişkin MESEM ölümleri listelerinde yer alıyor. Kayıt ek kaynaklarla güçlendirilmeye açık olarak tutulmaktadır.",
     "detail": [
       "Kaynaklarda MESEM kapsamında mobilya atölyesinde çalışırken üzerine suntaların devrilmesi sonucu yaşamını yitirdiği aktarılıyor.",
       "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
@@ -444,7 +444,7 @@
     "sector": "Klima tesisatı",
     "status": "Kesin / güçlü",
     "shortSummary": "Kaynaklarda MESEM kapsamında klima tesisatı işi sırasında çatıdan düşerek yaşamını yitirdiği aktarılıyor.",
-    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "note": "2023-2024 dönemine ilişkin MESEM ölümleri listelerinde yer alıyor. Olay bilgisi kamuya açık kaynaklarda aktarılan haliyle verilmiştir.",
     "detail": [
       "Kaynaklarda MESEM kapsamında klima tesisatı işi sırasında çatıdan düşerek yaşamını yitirdiği aktarılıyor.",
       "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
@@ -466,7 +466,7 @@
     "sector": "Elektrik",
     "status": "Kontrol gerekli",
     "shortSummary": "Kaynaklarda MESEM kapsamında elektrik işi sırasında elektrik direğinden arıtma havuzuna düşerek yaşamını yitirdiği aktarılıyor.",
-    "note": "MESEM bağlantısı kaynaklarda güçlü; ikinci kaynak kontrolü önerilir.",
+    "note": "MESEM bağlantısı kaynaklarda güçlü biçimde yer alıyor. Kayıt ek kaynaklarla güçlendirilmeye açık olarak tutulmaktadır.",
     "detail": [
       "Kaynaklarda MESEM kapsamında elektrik işi sırasında elektrik direğinden arıtma havuzuna düşerek yaşamını yitirdiği aktarılıyor.",
       "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
@@ -488,7 +488,7 @@
     "sector": "İnşaat / elektrik tesisatı",
     "status": "Kesin / güçlü",
     "shortSummary": "Kaynaklarda MESEM kapsamında inşaatta elektrik tesisatı işi sırasında yüksekten düşerek yaşamını yitirdiği aktarılıyor.",
-    "note": "2023-2024 MESEM ölümleri listesinde yer alıyor; yayın öncesi ikinci kaynak kontrolü önerilir.",
+    "note": "2023-2024 dönemine ilişkin MESEM ölümleri listelerinde yer alıyor. Olay bilgisi kamuya açık kaynaklarda aktarılan haliyle verilmiştir.",
     "detail": [
       "Kaynaklarda MESEM kapsamında inşaatta elektrik tesisatı işi sırasında yüksekten düşerek yaşamını yitirdiği aktarılıyor.",
       "Bu kayıtta kısa özet kamuya açık haber ve hak örgütü kaynaklarından sadeleştirilerek hazırlanmıştır. Yayın öncesinde tarih, yaş ve olay yeri ikinci kaynakla karşılaştırılmalıdır.",
