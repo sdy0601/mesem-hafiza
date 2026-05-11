@@ -35,7 +35,7 @@ function ageLabel(item) {
 
 function statusClass(status) {
   if (status === "Kontrol gerekli") return "review";
-  if (status === "Aday kayıt") return "candidate";
+  if (status === "Aday kayıt" || status === "Güçlü aday") return "candidate";
   if (status === "MESEM dışı / doğrulanmadı") return "child";
   return "";
 }

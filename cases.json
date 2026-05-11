@@ -531,7 +531,7 @@
     "sector": "Çiftlik / hayvancılık",
     "status": "MESEM dışı / doğrulanmadı",
     "shortSummary": "Kaynaklarda, Polatlı Türkkarsak Mahallesi kırsalındaki bir çiftlikte çalışırken yem karma makinesine sıkışarak yaşamını yitirdiği aktarılıyor.",
-    "note": "Bu kayıt çocuk işçi ölümü olarak haberleştirilmiştir. Kamuya açık kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak haberleştirilmiştir. Kaynaklarda isim Mehmet / Muhammed / Muhammet Daniş biçimlerinde geçebilmektedir. Kamuya açık kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir.",
     "detail": [
       "Basına yansıyan bilgilere göre Mehmet Daniş, Ankara Polatlı’nın Türkkarsak Mahallesi kırsalındaki bir çiftlikte çalıştığı sırada yem karma makinesine sıkıştı ve sağlık ekiplerinin müdahalesine rağmen yaşamını yitirdi.",
       "Haberlerde kardeşini kurtarmaya çalışan ablasının da makineye kapılarak ağır yaralandığı; bazı kaynaklarda kolunu kaybettiği aktarıldı.",
@@ -545,6 +545,10 @@
       {
         "label": "Sendika.org",
         "url": "https://sendika.org/2026/05/ankara-polatlida-cocuk-isci-cinayeti-yem-karma-makinesine-kapilan-mehmet-oldu-ablasi-kolunu-kaybetti-747655"
+      },
+      {
+        "label": "Yeni Yaşam Gazetesi",
+        "url": "https://yeniyasamgazetesi9.com/yem-karma-makinesine-sikisan-13-yasindaki-cocuk-isci-yasamini-yitirdi/"
       }
     ]
   },
@@ -869,6 +873,41 @@
       {
         "label": "Sendika.org - 2025 çocuk işçi raporu",
         "url": "https://sendika.org/2026/01/2025te-en-az-94-cocuk-isci-is-cinayetlerinde-yasamini-yitirdi-741703"
+      }
+    ]
+  },
+  {
+    "id": "mesem-yigit-hikmet-keskinsoy-2026",
+    "category": "mesem",
+    "name": "Yiğit Hikmet Keskinsoy",
+    "age": 15,
+    "city": "Samsun / Çarşamba",
+    "date": "2026-05-11",
+    "sector": "Torna atölyesi / sanayi",
+    "status": "Güçlü aday",
+    "shortSummary": "Kaynaklarda, Çarşamba Sanayi Sitesi’nde çırak olarak çalıştığı torna atölyesinde tüfeğin ateş alması sonucu yaşamını yitirdiği aktarılıyor.",
+    "note": "Haberlerde çırak olarak aktarılıyor. Çarşamba Mesleki Eğitim Merkezi’nin 2026 Ocak ve Mart devlet katkısı öğrenci ödeme listelerinde aynı isim ve EMİN OTO işyeri bilgisi yer aldığı için MESEM bağlantısı güçlü aday olarak değerlendirilmiştir; nihai doğrulama için ek resmi açıklama/soruşturma bilgisi takip edilmelidir.",
+    "detail": [
+      "Basına yansıyan bilgilere göre Yiğit Hikmet Keskinsoy, Samsun’un Çarşamba ilçesindeki Sanayi Sitesi’nde çırak olarak çalıştığı torna atölyesinde bir tüfeğin ateş alması sonucu yaşamını yitirdi.",
+      "Yeniçağ haberinde olayla ilgili soruşturma başlatıldığı aktarılıyor. İSİG Meclisi paylaşımında da Yiğit Hikmet Keskinsoy’un 15 yaşında ve çırak olduğu, çalıştığı torna atölyesinde tüfeğin ateş alması sonucu öldüğü belirtiliyor.",
+      "Çarşamba Mesleki Eğitim Merkezi’nin kamuya açık devlet katkısı öğrenci ödeme listelerinde aynı isim, EMİN OTO işyeri altında görülüyor. Bu nedenle kayıt MESEM sekmesine güçlü aday olarak alınmıştır; MESEM bağlantısını kesinleştiren yeni kaynak bulunursa doğrulama derecesi güncellenmelidir."
+    ],
+    "sources": [
+      {
+        "label": "Yeniçağ - 11 Mayıs 2026",
+        "url": "https://www.yenicaggazetesi.com/carklar-bu-kez-cocuklari-ezdi-bir-gunde-iki-evlat-iki-cocuk-isci-cinayeti-1028841h.htm"
+      },
+      {
+        "label": "İSİG Meclisi / X",
+        "url": "https://x.com/isigmeclisi/status/2053857230932340862"
+      },
+      {
+        "label": "Çarşamba MEM - 2026 Ocak ödeme listesi",
+        "url": "https://carsambamem.meb.k12.tr/meb_iys_dosyalar/55/05/277924/dosyalar/2026_02/699d6a1cd2991210522359_2026_OCAK_DEVLET_KATKISI_%C3%96%C4%9ERENC%C4%B0_%C3%96DEME_L%C4%B0STES%C4%B0.pdf"
+      },
+      {
+        "label": "Çarşamba MEM - 2026 Mart ödeme listesi",
+        "url": "https://carsambamem.meb.k12.tr/meb_iys_dosyalar/55/05/277924/dosyalar/2026_04/69ef1e5be6ba5328229732_2026_MART_DEVLET_KATKISI_%C3%96%C4%9ERENC%C4%B0_%C3%96DEME_L%C4%B0STES%C4%B0.pdf"
       }
     ]
   }

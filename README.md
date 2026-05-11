@@ -1,53 +1,29 @@
 # MESEM Hafıza
 
-Bu paket, `https://mesem-hafiza.vercel.app/` sitesinin v6 sürümüdür.
+Kamuya açık kaynaklara dayanan, MESEM kapsamında veya MESEM dışı çocuk işçi olarak çalışırken yaşamını yitirdiği belirtilen çocuklar için hazırlanmış bağımsız hafıza sayfası.
 
-## v6 değişiklikleri
+## v8 notları
 
-- v5’teki sayfalı yapı korundu: her sayfada 8 kayıt gösterilir.
-- Siteye iki ayrı sekme eklendi:
-  - **MESEM Kayıtları**
-  - **Çocuk İşçi Kayıtları**
-- `cases.json` içindeki kayıtlar artık `category` alanıyla ayrılır:
-  - `mesem`
-  - `child_worker`
-- Mehmet Daniş kaydı, MESEM bağlantısı kamuya açık kaynaklarda doğrulanmadığı için `child_worker` kategorisine eklendi.
+- v7'deki iki sekmeli ve sayfalı yapı korundu.
+- `MESEM Kayıtları` bölümüne Yiğit Hikmet Keskinsoy eklendi.
+- Yiğit Hikmet Keskinsoy, haberlerde çırak olarak aktarılması ve Çarşamba Mesleki Eğitim Merkezi'nin kamuya açık 2026 ödeme listelerinde aynı ismin yer alması nedeniyle `Güçlü aday` statüsüyle MESEM sekmesine alındı.
+- Mehmet Daniş kaydında isim varyantları ve MESEM bağlantısının doğrulanmadığına ilişkin not güçlendirildi.
 
 ## Dosyalar
 
-- `index.html`: Ana sayfa
-- `styles.css`: Tasarım
-- `app.js`: Filtreleme, sekmeler, sayfalama, detay penceresi
-- `cases.json`: Veri dosyası
-- `data-template.csv`: Yeni kayıt ekleme şablonu
-- `vercel.json`: Vercel ayarı
+- `index.html`: sayfa iskeleti
+- `styles.css`: tasarım
+- `app.js`: listeleme, sekmeler, sayfalama ve modal davranışı
+- `cases.json`: vaka verileri
+- `data-template.csv`: yeni vaka giriş şablonu
+- `vercel.json`: Vercel yönlendirme ayarı
 
 ## Güncelleme akışı
 
-1. `cases.json` içinde yeni kayıt ekle veya mevcut kaydı düzenle.
-2. GitHub reposuna dosyaları yükle.
-3. `Commit changes` yap.
-4. Vercel otomatik olarak siteyi yeniden yayınlar.
+1. `cases.json` içinde yeni kayıt eklenir veya mevcut kayıt düzenlenir.
+2. GitHub'a dosyalar yüklenir.
+3. Vercel otomatik olarak yeni sürümü yayına alır.
 
-## Kategori kullanımı
+## Yayın notu
 
-MESEM bağlantısı açık veya güçlü olan kayıtlar:
-
-```json
-"category": "mesem"
-```
-
-MESEM dışı ya da MESEM bağlantısı doğrulanmamış 18 yaş altı çocuk işçi kayıtları:
-
-```json
-"category": "child_worker"
-```
-
-## Not
-
-Bu site resmi veri tabanı değildir. Kayıtlar kamuya açık kaynaklara dayanır. Her yeni kayıt kaynak kontrolü ve hukuki dil açısından değerlendirilmelidir.
-
-
-## v7 notu
-
-Bu sürümde v6'daki iki sekmeli ve sayfalı yapı korunmuştur. Çocuk İşçi Kayıtları bölümü, İSİG Meclisi'nin 2025 çocuk iş cinayetleri değerlendirmesinde adı geçen meslek lisesi/staj ve moto kurye çocuk kayıtlarıyla genişletilmiştir. Bu kayıtların bir kısmında tekil olay ayrıntıları ayrıca kaynaklandırılmayı beklediği için not alanlarında kontrollü dil kullanılmıştır.
+Bu site resmi veri tabanı değildir. Kayıtlar kamuya açık kaynaklara dayanır. MESEM bağlantısı kesin olmayan kayıtlar ayrıca işaretlenir.
