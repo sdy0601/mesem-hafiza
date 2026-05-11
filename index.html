@@ -4,14 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>MESEM Hafıza</title>
-  <meta name="description" content="MESEM kapsamında çalışırken yaşamını yitirdiği kamuya açık kaynaklarda belirtilen çocuklar için kaynaklı hafıza alanı." />
+  <meta name="description" content="MESEM kapsamında veya MESEM dışı çocuk işçi olarak çalışırken yaşamını yitirdiği kamuya açık kaynaklarda belirtilen çocuklar için kaynaklı hafıza alanı." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="#top">MESEM Hafıza</a>
     <nav>
-      <a href="#vakalar">Vakalar</a>
+      <a href="#vakalar">Kayıtlar</a>
       <a href="#metodoloji">Metodoloji</a>
       <a href="#bildirim">Bildirim</a>
     </nav>
@@ -19,47 +19,47 @@
 
   <main id="top">
     <section class="hero">
-      <div class="eyebrow">Açık kaynaklı hafıza arşivi</div>
-      <h1>MESEM kapsamında yaşamını yitiren çocuklar</h1>
-      <p class="lead">Bu arşiv, kamuya açık haberler, hak örgütü raporları ve resmi açıklamalar üzerinden MESEM, çıraklık, staj veya mesleki eğitim ilişkisi belirtilen çocuk ölümlerini kaynaklarıyla birlikte görünür kılmak için hazırlanmıştır.</p>
+      <div class="eyebrow">Açık kaynaklı hafıza sayacı</div>
+      <h1>Çalışırken yaşamını yitiren çocuklar</h1>
+      <p class="lead">Bu sayfa, kamuya açık haberler, hak örgütü raporları ve resmi açıklamalar üzerinden MESEM kapsamında ya da MESEM dışı çocuk işçi olarak çalışırken yaşamını yitirdiği belirtilen çocukları kaynaklarıyla birlikte görünür kılmak için hazırlanmıştır.</p>
       <div class="hero-actions">
-        <a class="btn primary" href="#vakalar">Vakaları gör</a>
+        <a class="btn primary" href="#vakalar">Kayıtları gör</a>
         <a class="btn secondary" href="#metodoloji">Nasıl doğrulanıyor?</a>
       </div>
     </section>
 
     <section class="stats" aria-label="Özet sayaçlar">
       <article>
-        <span>Kayıtlı vaka</span>
-        <strong id="stat-total">-</strong>
-        <small>Site veri tabanındaki kayıt sayısı</small>
+        <span>MESEM kaydı</span>
+        <strong id="stat-mesem">-</strong>
+        <small>MESEM bağlantısı olan veya bu kapsamda değerlendirilen kayıtlar</small>
+      </article>
+      <article>
+        <span>Çocuk işçi kaydı</span>
+        <strong id="stat-child-worker">-</strong>
+        <small>MESEM dışı veya bağlantısı doğrulanmamış 18 yaş altı kayıtlar</small>
       </article>
       <article>
         <span>Kesin / güçlü</span>
         <strong id="stat-strong">-</strong>
-        <small>MESEM bağlantısı kaynaklarda açık</small>
-      </article>
-      <article>
-        <span>Kontrol gerekli</span>
-        <strong id="stat-review">-</strong>
-        <small>Ek kaynak veya hukuki dil kontrolü gerekir</small>
+        <small>MESEM bağlantısı kaynaklarda açık kayıtlar</small>
       </article>
       <article>
         <span>En küçük yaş</span>
         <strong id="stat-youngest">-</strong>
-        <small>Kaynaklarda belirtilen yaşlara göre</small>
+        <small>Tüm kayıtlarda kaynaklarda belirtilen yaşlara göre</small>
       </article>
     </section>
 
     <section class="notice">
-      <strong>Not:</strong> Bu sayfa resmi bir veri tabanı değildir. Kayıtlar kamuya açık kaynaklara dayanır. Eksik, hatalı veya güncellenmesi gereken bilgiler için bildirim yapılabilir; düzeltme talepleri kaynak karşılaştırmasıyla değerlendirilir.
+      <strong>Not:</strong> Bu sayfa resmi bir veri tabanı değildir. Kayıtlar kamuya açık kaynaklara dayanır. MESEM kayıtları ile MESEM dışı / bağlantısı doğrulanmamış çocuk işçi kayıtları ayrı tutulur. Eksik, hatalı veya güncellenmesi gereken bilgiler için bildirim yapılabilir; düzeltme talepleri kaynak karşılaştırmasıyla değerlendirilir.
     </section>
 
     <section id="vakalar" class="section">
       <div class="section-head">
         <div>
-          <h2>Vaka listesi</h2>
-          <p>Her kartta kısa özet bulunur. Detay ve kaynak bağlantıları için karta tıklanabilir.</p>
+          <h2>Kayıtlar</h2>
+          <p>MESEM kayıtları ve MESEM dışı çocuk işçi kayıtları ayrı sekmelerde gösterilir. Her kartta kısa özet bulunur; detay ve kaynak bağlantıları için karta tıklanabilir.</p>
         </div>
         <div class="controls">
           <input id="searchInput" type="search" placeholder="İsim, şehir, sektör ara" />
@@ -68,39 +68,49 @@
             <option value="Kesin / güçlü">Kesin / güçlü</option>
             <option value="Kontrol gerekli">Kontrol gerekli</option>
             <option value="Aday kayıt">Aday kayıt</option>
+            <option value="MESEM dışı / doğrulanmadı">MESEM dışı / doğrulanmadı</option>
           </select>
         </div>
       </div>
+
+      <div class="tabs" role="tablist" aria-label="Kayıt kategorileri">
+        <button id="tab-mesem" class="tab-btn active" type="button" data-category="mesem" role="tab" aria-selected="true">MESEM Kayıtları <span id="tab-count-mesem">-</span></button>
+        <button id="tab-child-worker" class="tab-btn" type="button" data-category="child_worker" role="tab" aria-selected="false">Çocuk İşçi Kayıtları <span id="tab-count-child-worker">-</span></button>
+      </div>
+
+      <div id="categoryIntro" class="category-intro"></div>
+      <div id="resultSummary" class="result-summary" aria-live="polite"></div>
       <div id="casesList" class="cases-list">Veri yükleniyor...</div>
+      <nav id="pagination" class="pagination" aria-label="Kayıt sayfaları"></nav>
     </section>
 
     <section id="metodoloji" class="section methodology">
       <h2>Metodoloji ve yayın ilkesi</h2>
       <div class="method-grid">
         <article>
-          <h3>Dahil etme kriteri</h3>
-          <p>Bu arşive, kamuya açık kaynaklarda MESEM, mesleki eğitim merkezi, çıraklık, staj veya mesleki eğitim ilişkisi belirtilen çocuk ölümleri dahil edilir.</p>
+          <h3>İki ayrı kategori</h3>
+          <p>MESEM bağlantısı bulunan veya bu kapsamda değerlendirilen kayıtlar “MESEM Kayıtları” altında tutulur. MESEM bağlantısı doğrulanmamış ya da MESEM dışı çocuk işçi ölümleri “Çocuk İşçi Kayıtları” altında ayrı gösterilir.</p>
         </article>
         <article>
           <h3>Doğrulama derecesi</h3>
-          <p>“Kesin / güçlü” ibaresi, MESEM bağlantısının kaynaklarda açık biçimde yer aldığı kayıtlar için kullanılır. “Kontrol gerekli” ibaresi, ek kaynakla güçlendirilmesi veya statüsü ayrıca netleştirilmesi gereken kayıtları gösterir.</p>
+          <p>“Kesin / güçlü” ibaresi, MESEM bağlantısının kaynaklarda açık biçimde yer aldığı kayıtlar için kullanılır. “Kontrol gerekli” veya “MESEM dışı / doğrulanmadı” ibareleri, statüsü ayrıca izlenmesi gereken kayıtları gösterir.</p>
         </article>
         <article>
           <h3>Hukuki dil</h3>
-          <p>Arşivde kişi, şirket veya kurumlara yönelik kesin suç isnadı kurulmaz. Metinlerde “basına yansıyan bilgilere göre”, “kaynaklarda aktarıldığı üzere” ve “belirtildi” gibi kaynak temelli ve ihtiyatlı ifadeler kullanılır.</p>
+          <p>Kayıtlarda kişi, şirket veya kurumlara yönelik kesin suç isnadı kurulmaz. Metinlerde “basına yansıyan bilgilere göre”, “kaynaklarda aktarıldığı üzere” ve “belirtildi” gibi kaynak temelli ve ihtiyatlı ifadeler kullanılır.</p>
         </article>
         <article>
           <h3>Düzeltme hakkı</h3>
-          <p>Bu arşivde eksik veya hatalı bilgi olduğunu düşünüyorsanız düzeltme talebi gönderebilirsiniz. Bildirimler kaynak karşılaştırmasıyla değerlendirilir; gerekli görülen kayıtlar güncellenir.</p>
+          <p>Bu sayfada eksik veya hatalı bilgi olduğunu düşünüyorsanız düzeltme talebi gönderebilirsiniz. Bildirimler kaynak karşılaştırmasıyla değerlendirilir; gerekli görülen kayıtlar güncellenir.</p>
         </article>
       </div>
     </section>
 
     <section id="bildirim" class="section report-box">
       <h2>Yeni vaka veya düzeltme bildirimi</h2>
-      <p>Yeni vaka, kaynak bağlantısı, düzeltme talebi veya eksik bilgi bildirimi için e-posta gönderebilirsiniz. Gönderilen bilgiler kaynak karşılaştırmasıyla incelenir; doğrulanabilen bilgiler arşive yansıtılır.</p>
+      <p>Yeni vaka, kaynak bağlantısı, düzeltme talebi veya eksik bilgi bildirimi için e-posta gönderebilirsiniz. Lütfen bildirimin MESEM bağlantılı mı yoksa MESEM dışı çocuk işçi ölümü mü olduğunu, mümkünse kaynak linkleriyle birlikte belirtin.</p>
       <p class="report-email">E-posta: <a href="mailto:mesemhafiza@gmail.com">mesemhafiza@gmail.com</a></p>
-      <a class="btn secondary" href="mailto:mesemhafiza@gmail.com?subject=MESEM%20Haf%C4%B1za%20bildirim&body=Bildirim%20t%C3%BCr%C3%BC%3A%0AAd%20soyad%20%2F%20vaka%20ad%C4%B1%3A%0AYa%C5%9F%3A%0A%C5%9Eehir%3A%0ATarih%3A%0AOlay%20%C3%B6zeti%3A%0AKaynak%20linkleri%3A%0AEk%20not%3A">E-posta gönder</a>
+      <a class="btn secondary" href="mailto:mesemhafiza@gmail.com?subject=MESEM%20Haf%C4%B1za%20bildirim&body=Bildirim%20t%C3%BCr%C3%BC%3A%0AKategori%20%28MESEM%20%2F%20%C3%87ocuk%20i%C5%9F%C3%A7i%29%3A%0AAd%20soyad%20%2F%20vaka%20ad%C4%B1%3A%0AYa%C5%9F%3A%0A%C5%9Eehir%3A%0ATarih%3A%0AOlay%20%C3%B6zeti%3A%0AKaynak%20linkleri%3A%0AEk%20not%3A">E-posta gönder</a>
     </section>
   </main>
 
@@ -118,7 +128,7 @@
   </div>
 
   <footer>
-    MESEM Hafıza, kamuya açık kaynaklara dayanan bağımsız bir hafıza arşividir. Resmi veri tabanı değildir.
+    MESEM Hafıza, kamuya açık kaynaklara dayanan bağımsız bir hafıza sayfasıdır. Resmi veri tabanı değildir.
   </footer>
 
   <script src="app.js"></script>

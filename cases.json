@@ -27,7 +27,8 @@
         "label": "Yeni Şafak / İHA",
         "url": "https://www.yenisafak.com/foto-galeri/hayat/staj-yaptigi-pastanede-elektrik-akimina-kapilmisti-16-yasindaki-mahirin-olumunde-korkunc-gercek-ortaya-cikti-4820873"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 2,
@@ -57,7 +58,8 @@
         "label": "OdaTV",
         "url": "https://www.odatv.com/guncel/17-yasinda-insaatta-staj-yapiyordu-duserek-hayatini-kaybetti-120143811"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 3,
@@ -87,7 +89,8 @@
         "label": "Independent Türkçe",
         "url": "https://www.indyturk.com/node/768352"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 4,
@@ -116,7 +119,8 @@
         "label": "BirGün",
         "url": "https://www.birgun.net/haber/kardemir-de-is-cinayeti-17-yasindaki-stajyer-ogrenci-hayatini-kaybetti-651397"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 5,
@@ -137,7 +141,8 @@
         "label": "İSİG Meclisi / Facebook",
         "url": "https://www.facebook.com/isigmeclisi/posts/arda-dirmilli17-ya%C5%9F%C4%B1nda-mesem-%C3%B6%C4%9Frencisi-s%C4%B1hhi-tesisat%C3%A7%C4%B1n%C4%B1n-yan%C4%B1nda-%C3%A7%C4%B1rak-olarak-/1082205724096950/"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 6,
@@ -166,7 +171,8 @@
         "label": "Pervin Kaplan",
         "url": "https://www.pervinkaplan.com/detay/4-ayda-24-cocuk-isci-cinayeti/31206"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 7,
@@ -196,7 +202,8 @@
         "label": "Halk TV",
         "url": "https://halktv.com.tr/gundem/17-yasindaki-mesem-ogrencisi-calistigi-is-yerinde-yasamina-son-verdi-919866h"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 8,
@@ -225,7 +232,8 @@
         "label": "DHA",
         "url": "https://www.dha.com.tr/gundem/av-tufegiyle-basindan-vurulan-14-yasindaki-muammer-oldu-2522033"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 9,
@@ -250,7 +258,8 @@
         "label": "Emek.org.tr",
         "url": "https://emek.org.tr/kasim-ayinda-is-cinayetlerinde-164-isci-yasamini-yitirdi.html"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 10,
@@ -279,7 +288,8 @@
         "label": "Evrensel / Pınar Öğünç",
         "url": "https://www.evrensel.net/yazi/95900/hep-is-yunus-emreler-din-ve-motor"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 11,
@@ -301,7 +311,8 @@
         "label": "Sendika.org",
         "url": "https://sendika.org/2025/11/2025in-78-cocuk-isci-olumu-16-yasindaki-alperen-mesem-projesi-kapsaminda-yasamini-yitirdi-737119"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 12,
@@ -323,7 +334,8 @@
         "label": "İSİG Meclisi",
         "url": "https://www.isigmeclisi.org/21103-mesem-de-biten-hayatlar-alperen-arda-eren-erol-can-ulas-murat-can-alpere"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 13,
@@ -345,7 +357,8 @@
         "label": "İSİG Meclisi",
         "url": "https://www.isigmeclisi.org/21103-mesem-de-biten-hayatlar-alperen-arda-eren-erol-can-ulas-murat-can-alpere"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 14,
@@ -367,7 +380,8 @@
         "label": "İSİG Meclisi",
         "url": "https://www.isigmeclisi.org/21103-mesem-de-biten-hayatlar-alperen-arda-eren-erol-can-ulas-murat-can-alpere"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 15,
@@ -389,7 +403,8 @@
         "label": "İSİG Meclisi",
         "url": "https://www.isigmeclisi.org/21103-mesem-de-biten-hayatlar-alperen-arda-eren-erol-can-ulas-murat-can-alpere"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 16,
@@ -411,7 +426,8 @@
         "label": "Bianet",
         "url": "https://bianet.org/haber/bakan-yusuf-tekin-mesemlerdeki-olumlerden-bihaber-299848"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 17,
@@ -433,7 +449,8 @@
         "label": "İSİG Meclisi",
         "url": "https://www.isigmeclisi.org/21103-mesem-de-biten-hayatlar-alperen-arda-eren-erol-can-ulas-murat-can-alpere"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 18,
@@ -455,7 +472,8 @@
         "label": "Bianet",
         "url": "https://bianet.org/haber/bakan-yusuf-tekin-mesemlerdeki-olumlerden-bihaber-299848"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 19,
@@ -477,7 +495,8 @@
         "label": "İSİG Meclisi",
         "url": "https://www.isigmeclisi.org/21103-mesem-de-biten-hayatlar-alperen-arda-eren-erol-can-ulas-murat-can-alpere"
       }
-    ]
+    ],
+    "category": "mesem"
   },
   {
     "id": 20,
@@ -498,6 +517,358 @@
       {
         "label": "Bianet",
         "url": "https://bianet.org/haber/bakan-yusuf-tekin-mesemlerdeki-olumlerden-bihaber-299848"
+      }
+    ],
+    "category": "mesem"
+  },
+  {
+    "id": "child-mehmet-danis-2026",
+    "category": "child_worker",
+    "name": "Mehmet Daniş",
+    "age": 13,
+    "city": "Ankara / Polatlı",
+    "date": "2026-05-11",
+    "sector": "Çiftlik / hayvancılık",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "Kaynaklarda, Polatlı Türkkarsak Mahallesi kırsalındaki bir çiftlikte çalışırken yem karma makinesine sıkışarak yaşamını yitirdiği aktarılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak haberleştirilmiştir. Kamuya açık kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir.",
+    "detail": [
+      "Basına yansıyan bilgilere göre Mehmet Daniş, Ankara Polatlı’nın Türkkarsak Mahallesi kırsalındaki bir çiftlikte çalıştığı sırada yem karma makinesine sıkıştı ve sağlık ekiplerinin müdahalesine rağmen yaşamını yitirdi.",
+      "Haberlerde kardeşini kurtarmaya çalışan ablasının da makineye kapılarak ağır yaralandığı; bazı kaynaklarda kolunu kaybettiği aktarıldı.",
+      "Kamuya açık kaynaklarda olayın MESEM bağlantısı açık biçimde doğrulanmadığı için bu kayıt, MESEM dışı / bağlantısı doğrulanmamış çocuk işçi ölümleri bölümünde tutulur. MESEM bağlantısına dair güvenilir yeni kaynak bulunursa kayıt yeniden değerlendirilebilir."
+    ],
+    "sources": [
+      {
+        "label": "DHA",
+        "url": "https://www.dha.com.tr/yerel-haberler/ankara/polatli/polatlida-yem-karma-makinesine-sikisan-cocuk-h-2870561"
+      },
+      {
+        "label": "Sendika.org",
+        "url": "https://sendika.org/2026/05/ankara-polatlida-cocuk-isci-cinayeti-yem-karma-makinesine-kapilan-mehmet-oldu-ablasi-kolunu-kaybetti-747655"
+      }
+    ]
+  },
+  {
+    "id": "child-staj-turhan-karabulut-2025",
+    "category": "child_worker",
+    "name": "Turhan Karabulut",
+    "age": null,
+    "city": "Türkiye / şehir bilgisi araştırılıyor",
+    "date": "2025",
+    "sector": "Meslek lisesi / staj",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "İSİG Meclisi’nin 2025 çocuk iş cinayetleri değerlendirmesinde Turhan Karabulut, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olup işyerinde staj yaparken yaşamını yitiren öğrenci/işçiler arasında anılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak sınıflandırılmıştır. Kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir; tekil olay ayrıntıları ayrıca kaynaklandırılacaktır.",
+    "detail": [
+      "İSİG Meclisi’nin 2025 çocuk iş cinayetleri raporunda Turhan Karabulut, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olarak işyerinde staj yaparken yaşamını yitirdiği belirtilen öğrenci/işçiler arasında yer alıyor.",
+      "Bu kayıt, MESEM bağlantısı açık biçimde gösterilmediği için Çocuk İşçi Kayıtları bölümünde tutulmaktadır. Olayın şehir, işkolu, tarih ve soruşturma ayrıntıları için ek kaynak taraması sürdürülmelidir.",
+      "Anlatım, kamuya açık raporda yer alan bilgilerle sınırlıdır; kesin suç isnadı kurmadan, kaynak temelli ve ihtiyatlı dil kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi - 2025 Çocuk İş Cinayetleri Raporu",
+        "url": "https://www.isigmeclisi.org/21554-cocuk-isciligi-ile-mucadeleye-2025-yilinda-en-az-94-cocuk-isci-ha"
+      },
+      {
+        "label": "T24 - İSİG 2025 çocuk işçi raporu",
+        "url": "https://t24.com.tr/haber/isig-meclisi-2025te-en-az-94-cocuk-isci-hayatini-kaybetti%2C1295838"
+      }
+    ]
+  },
+  {
+    "id": "child-staj-mehmet-dalli-2025",
+    "category": "child_worker",
+    "name": "Mehmet Dallı",
+    "age": null,
+    "city": "Türkiye / şehir bilgisi araştırılıyor",
+    "date": "2025",
+    "sector": "Meslek lisesi / staj",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "İSİG Meclisi’nin 2025 çocuk iş cinayetleri değerlendirmesinde Mehmet Dallı, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olup işyerinde staj yaparken yaşamını yitiren öğrenci/işçiler arasında anılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak sınıflandırılmıştır. Kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir; tekil olay ayrıntıları ayrıca kaynaklandırılacaktır.",
+    "detail": [
+      "İSİG Meclisi’nin 2025 çocuk iş cinayetleri raporunda Mehmet Dallı, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olarak işyerinde staj yaparken yaşamını yitirdiği belirtilen öğrenci/işçiler arasında yer alıyor.",
+      "Bu kayıt, MESEM bağlantısı açık biçimde gösterilmediği için Çocuk İşçi Kayıtları bölümünde tutulmaktadır. Olayın şehir, işkolu, tarih ve soruşturma ayrıntıları için ek kaynak taraması sürdürülmelidir.",
+      "Anlatım, kamuya açık raporda yer alan bilgilerle sınırlıdır; kesin suç isnadı kurmadan, kaynak temelli ve ihtiyatlı dil kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi - 2025 Çocuk İş Cinayetleri Raporu",
+        "url": "https://www.isigmeclisi.org/21554-cocuk-isciligi-ile-mucadeleye-2025-yilinda-en-az-94-cocuk-isci-ha"
+      },
+      {
+        "label": "T24 - İSİG 2025 çocuk işçi raporu",
+        "url": "https://t24.com.tr/haber/isig-meclisi-2025te-en-az-94-cocuk-isci-hayatini-kaybetti%2C1295838"
+      }
+    ]
+  },
+  {
+    "id": "child-staj-necip-fazil-cirak-2025",
+    "category": "child_worker",
+    "name": "Necip Fazıl Çırak",
+    "age": null,
+    "city": "Türkiye / şehir bilgisi araştırılıyor",
+    "date": "2025",
+    "sector": "Meslek lisesi / staj",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "İSİG Meclisi’nin 2025 çocuk iş cinayetleri değerlendirmesinde Necip Fazıl Çırak, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olup işyerinde staj yaparken yaşamını yitiren öğrenci/işçiler arasında anılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak sınıflandırılmıştır. Kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir; tekil olay ayrıntıları ayrıca kaynaklandırılacaktır.",
+    "detail": [
+      "İSİG Meclisi’nin 2025 çocuk iş cinayetleri raporunda Necip Fazıl Çırak, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olarak işyerinde staj yaparken yaşamını yitirdiği belirtilen öğrenci/işçiler arasında yer alıyor.",
+      "Bu kayıt, MESEM bağlantısı açık biçimde gösterilmediği için Çocuk İşçi Kayıtları bölümünde tutulmaktadır. Olayın şehir, işkolu, tarih ve soruşturma ayrıntıları için ek kaynak taraması sürdürülmelidir.",
+      "Anlatım, kamuya açık raporda yer alan bilgilerle sınırlıdır; kesin suç isnadı kurmadan, kaynak temelli ve ihtiyatlı dil kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi - 2025 Çocuk İş Cinayetleri Raporu",
+        "url": "https://www.isigmeclisi.org/21554-cocuk-isciligi-ile-mucadeleye-2025-yilinda-en-az-94-cocuk-isci-ha"
+      },
+      {
+        "label": "T24 - İSİG 2025 çocuk işçi raporu",
+        "url": "https://t24.com.tr/haber/isig-meclisi-2025te-en-az-94-cocuk-isci-hayatini-kaybetti%2C1295838"
+      }
+    ]
+  },
+  {
+    "id": "child-staj-hilal-ozdemir-2025",
+    "category": "child_worker",
+    "name": "Hilal Özdemir",
+    "age": null,
+    "city": "Türkiye / şehir bilgisi araştırılıyor",
+    "date": "2025",
+    "sector": "Meslek lisesi / staj",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "İSİG Meclisi’nin 2025 çocuk iş cinayetleri değerlendirmesinde Hilal Özdemir, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olup işyerinde staj yaparken yaşamını yitiren öğrenci/işçiler arasında anılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak sınıflandırılmıştır. Kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir; tekil olay ayrıntıları ayrıca kaynaklandırılacaktır.",
+    "detail": [
+      "İSİG Meclisi’nin 2025 çocuk iş cinayetleri raporunda Hilal Özdemir, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olarak işyerinde staj yaparken yaşamını yitirdiği belirtilen öğrenci/işçiler arasında yer alıyor.",
+      "Bu kayıt, MESEM bağlantısı açık biçimde gösterilmediği için Çocuk İşçi Kayıtları bölümünde tutulmaktadır. Olayın şehir, işkolu, tarih ve soruşturma ayrıntıları için ek kaynak taraması sürdürülmelidir.",
+      "Anlatım, kamuya açık raporda yer alan bilgilerle sınırlıdır; kesin suç isnadı kurmadan, kaynak temelli ve ihtiyatlı dil kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi - 2025 Çocuk İş Cinayetleri Raporu",
+        "url": "https://www.isigmeclisi.org/21554-cocuk-isciligi-ile-mucadeleye-2025-yilinda-en-az-94-cocuk-isci-ha"
+      },
+      {
+        "label": "T24 - İSİG 2025 çocuk işçi raporu",
+        "url": "https://t24.com.tr/haber/isig-meclisi-2025te-en-az-94-cocuk-isci-hayatini-kaybetti%2C1295838"
+      }
+    ]
+  },
+  {
+    "id": "child-staj-bugrahan-sagdic-2025",
+    "category": "child_worker",
+    "name": "Buğrahan Sağdıç",
+    "age": null,
+    "city": "Türkiye / şehir bilgisi araştırılıyor",
+    "date": "2025",
+    "sector": "Meslek lisesi / staj",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "İSİG Meclisi’nin 2025 çocuk iş cinayetleri değerlendirmesinde Buğrahan Sağdıç, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olup işyerinde staj yaparken yaşamını yitiren öğrenci/işçiler arasında anılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak sınıflandırılmıştır. Kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir; tekil olay ayrıntıları ayrıca kaynaklandırılacaktır.",
+    "detail": [
+      "İSİG Meclisi’nin 2025 çocuk iş cinayetleri raporunda Buğrahan Sağdıç, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olarak işyerinde staj yaparken yaşamını yitirdiği belirtilen öğrenci/işçiler arasında yer alıyor.",
+      "Bu kayıt, MESEM bağlantısı açık biçimde gösterilmediği için Çocuk İşçi Kayıtları bölümünde tutulmaktadır. Olayın şehir, işkolu, tarih ve soruşturma ayrıntıları için ek kaynak taraması sürdürülmelidir.",
+      "Anlatım, kamuya açık raporda yer alan bilgilerle sınırlıdır; kesin suç isnadı kurmadan, kaynak temelli ve ihtiyatlı dil kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi - 2025 Çocuk İş Cinayetleri Raporu",
+        "url": "https://www.isigmeclisi.org/21554-cocuk-isciligi-ile-mucadeleye-2025-yilinda-en-az-94-cocuk-isci-ha"
+      },
+      {
+        "label": "T24 - İSİG 2025 çocuk işçi raporu",
+        "url": "https://t24.com.tr/haber/isig-meclisi-2025te-en-az-94-cocuk-isci-hayatini-kaybetti%2C1295838"
+      }
+    ]
+  },
+  {
+    "id": "child-staj-esma-nur-aydin-2025",
+    "category": "child_worker",
+    "name": "Esma Nur Aydın",
+    "age": null,
+    "city": "Türkiye / şehir bilgisi araştırılıyor",
+    "date": "2025",
+    "sector": "Meslek lisesi / staj",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "İSİG Meclisi’nin 2025 çocuk iş cinayetleri değerlendirmesinde Esma Nur Aydın, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olup işyerinde staj yaparken yaşamını yitiren öğrenci/işçiler arasında anılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak sınıflandırılmıştır. Kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir; tekil olay ayrıntıları ayrıca kaynaklandırılacaktır.",
+    "detail": [
+      "İSİG Meclisi’nin 2025 çocuk iş cinayetleri raporunda Esma Nur Aydın, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olarak işyerinde staj yaparken yaşamını yitirdiği belirtilen öğrenci/işçiler arasında yer alıyor.",
+      "Bu kayıt, MESEM bağlantısı açık biçimde gösterilmediği için Çocuk İşçi Kayıtları bölümünde tutulmaktadır. Olayın şehir, işkolu, tarih ve soruşturma ayrıntıları için ek kaynak taraması sürdürülmelidir.",
+      "Anlatım, kamuya açık raporda yer alan bilgilerle sınırlıdır; kesin suç isnadı kurmadan, kaynak temelli ve ihtiyatlı dil kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi - 2025 Çocuk İş Cinayetleri Raporu",
+        "url": "https://www.isigmeclisi.org/21554-cocuk-isciligi-ile-mucadeleye-2025-yilinda-en-az-94-cocuk-isci-ha"
+      },
+      {
+        "label": "T24 - İSİG 2025 çocuk işçi raporu",
+        "url": "https://t24.com.tr/haber/isig-meclisi-2025te-en-az-94-cocuk-isci-hayatini-kaybetti%2C1295838"
+      }
+    ]
+  },
+  {
+    "id": "child-staj-utku-okan-saylan-2025",
+    "category": "child_worker",
+    "name": "Utku Okan Saylan",
+    "age": null,
+    "city": "Türkiye / şehir bilgisi araştırılıyor",
+    "date": "2025",
+    "sector": "Meslek lisesi / staj",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "İSİG Meclisi’nin 2025 çocuk iş cinayetleri değerlendirmesinde Utku Okan Saylan, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olup işyerinde staj yaparken yaşamını yitiren öğrenci/işçiler arasında anılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak sınıflandırılmıştır. Kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir; tekil olay ayrıntıları ayrıca kaynaklandırılacaktır.",
+    "detail": [
+      "İSİG Meclisi’nin 2025 çocuk iş cinayetleri raporunda Utku Okan Saylan, MTAL, Ticaret, OSB veya Denizcilik Lisesi öğrencisi olarak işyerinde staj yaparken yaşamını yitirdiği belirtilen öğrenci/işçiler arasında yer alıyor.",
+      "Bu kayıt, MESEM bağlantısı açık biçimde gösterilmediği için Çocuk İşçi Kayıtları bölümünde tutulmaktadır. Olayın şehir, işkolu, tarih ve soruşturma ayrıntıları için ek kaynak taraması sürdürülmelidir.",
+      "Anlatım, kamuya açık raporda yer alan bilgilerle sınırlıdır; kesin suç isnadı kurmadan, kaynak temelli ve ihtiyatlı dil kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi - 2025 Çocuk İş Cinayetleri Raporu",
+        "url": "https://www.isigmeclisi.org/21554-cocuk-isciligi-ile-mucadeleye-2025-yilinda-en-az-94-cocuk-isci-ha"
+      },
+      {
+        "label": "T24 - İSİG 2025 çocuk işçi raporu",
+        "url": "https://t24.com.tr/haber/isig-meclisi-2025te-en-az-94-cocuk-isci-hayatini-kaybetti%2C1295838"
+      }
+    ]
+  },
+  {
+    "id": "child-kurye-yigit-karakurt-2025",
+    "category": "child_worker",
+    "name": "Yiğit Karakurt",
+    "age": null,
+    "city": "Türkiye / şehir bilgisi araştırılıyor",
+    "date": "2025",
+    "sector": "Moto kurye / hizmet",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "İSİG Meclisi’nin 2025 çocuk işçi ölümleri değerlendirmesinde Yiğit Karakurt, moto kurye olarak çalışırken yaşamını yitiren çocuklar arasında anılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak sınıflandırılmıştır. Kamuya açık kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir.",
+    "detail": [
+      "İSİG Meclisi’nin 2025 çocuk iş cinayetleri raporunda Yiğit Karakurt, son yıllarda kitleselleşen moto kurye işinde çalışırken yaşamını yitiren çocuklar arasında sayılıyor.",
+      "Bu kayıt, MESEM bağlantısı açık biçimde gösterilmediği için Çocuk İşçi Kayıtları bölümünde tutulmaktadır. Olayın şehir, tarih ve kaza/soruşturma ayrıntıları için ek kaynak taraması sürdürülmelidir.",
+      "Anlatım, kamuya açık raporda yer alan bilgilerle sınırlıdır; kesin suç isnadı kurmadan, kaynak temelli ve ihtiyatlı dil kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi - 2025 Çocuk İş Cinayetleri Raporu",
+        "url": "https://www.isigmeclisi.org/21554-cocuk-isciligi-ile-mucadeleye-2025-yilinda-en-az-94-cocuk-isci-ha"
+      },
+      {
+        "label": "Sendika.org - 2025 çocuk işçi raporu",
+        "url": "https://sendika.org/2026/01/2025te-en-az-94-cocuk-isci-is-cinayetlerinde-yasamini-yitirdi-741703"
+      }
+    ]
+  },
+  {
+    "id": "child-kurye-ahmet-gokduman-2025",
+    "category": "child_worker",
+    "name": "Ahmet Gökduman",
+    "age": null,
+    "city": "Türkiye / şehir bilgisi araştırılıyor",
+    "date": "2025",
+    "sector": "Moto kurye / hizmet",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "İSİG Meclisi’nin 2025 çocuk işçi ölümleri değerlendirmesinde Ahmet Gökduman, moto kurye olarak çalışırken yaşamını yitiren çocuklar arasında anılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak sınıflandırılmıştır. Kamuya açık kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir.",
+    "detail": [
+      "İSİG Meclisi’nin 2025 çocuk iş cinayetleri raporunda Ahmet Gökduman, son yıllarda kitleselleşen moto kurye işinde çalışırken yaşamını yitiren çocuklar arasında sayılıyor.",
+      "Bu kayıt, MESEM bağlantısı açık biçimde gösterilmediği için Çocuk İşçi Kayıtları bölümünde tutulmaktadır. Olayın şehir, tarih ve kaza/soruşturma ayrıntıları için ek kaynak taraması sürdürülmelidir.",
+      "Anlatım, kamuya açık raporda yer alan bilgilerle sınırlıdır; kesin suç isnadı kurmadan, kaynak temelli ve ihtiyatlı dil kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi - 2025 Çocuk İş Cinayetleri Raporu",
+        "url": "https://www.isigmeclisi.org/21554-cocuk-isciligi-ile-mucadeleye-2025-yilinda-en-az-94-cocuk-isci-ha"
+      },
+      {
+        "label": "Sendika.org - 2025 çocuk işçi raporu",
+        "url": "https://sendika.org/2026/01/2025te-en-az-94-cocuk-isci-is-cinayetlerinde-yasamini-yitirdi-741703"
+      }
+    ]
+  },
+  {
+    "id": "child-kurye-taha-tuna-2025",
+    "category": "child_worker",
+    "name": "Taha Tuna",
+    "age": null,
+    "city": "Türkiye / şehir bilgisi araştırılıyor",
+    "date": "2025",
+    "sector": "Moto kurye / hizmet",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "İSİG Meclisi’nin 2025 çocuk işçi ölümleri değerlendirmesinde Taha Tuna, moto kurye olarak çalışırken yaşamını yitiren çocuklar arasında anılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak sınıflandırılmıştır. Kamuya açık kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir.",
+    "detail": [
+      "İSİG Meclisi’nin 2025 çocuk iş cinayetleri raporunda Taha Tuna, son yıllarda kitleselleşen moto kurye işinde çalışırken yaşamını yitiren çocuklar arasında sayılıyor.",
+      "Bu kayıt, MESEM bağlantısı açık biçimde gösterilmediği için Çocuk İşçi Kayıtları bölümünde tutulmaktadır. Olayın şehir, tarih ve kaza/soruşturma ayrıntıları için ek kaynak taraması sürdürülmelidir.",
+      "Anlatım, kamuya açık raporda yer alan bilgilerle sınırlıdır; kesin suç isnadı kurmadan, kaynak temelli ve ihtiyatlı dil kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi - 2025 Çocuk İş Cinayetleri Raporu",
+        "url": "https://www.isigmeclisi.org/21554-cocuk-isciligi-ile-mucadeleye-2025-yilinda-en-az-94-cocuk-isci-ha"
+      },
+      {
+        "label": "Sendika.org - 2025 çocuk işçi raporu",
+        "url": "https://sendika.org/2026/01/2025te-en-az-94-cocuk-isci-is-cinayetlerinde-yasamini-yitirdi-741703"
+      }
+    ]
+  },
+  {
+    "id": "child-kurye-mert-ali-yigen-2025",
+    "category": "child_worker",
+    "name": "Mert Ali Yigen",
+    "age": null,
+    "city": "Türkiye / şehir bilgisi araştırılıyor",
+    "date": "2025",
+    "sector": "Moto kurye / hizmet",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "İSİG Meclisi’nin 2025 çocuk işçi ölümleri değerlendirmesinde Mert Ali Yigen, moto kurye olarak çalışırken yaşamını yitiren çocuklar arasında anılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak sınıflandırılmıştır. Kamuya açık kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir.",
+    "detail": [
+      "İSİG Meclisi’nin 2025 çocuk iş cinayetleri raporunda Mert Ali Yigen, son yıllarda kitleselleşen moto kurye işinde çalışırken yaşamını yitiren çocuklar arasında sayılıyor.",
+      "Bu kayıt, MESEM bağlantısı açık biçimde gösterilmediği için Çocuk İşçi Kayıtları bölümünde tutulmaktadır. Olayın şehir, tarih ve kaza/soruşturma ayrıntıları için ek kaynak taraması sürdürülmelidir.",
+      "Anlatım, kamuya açık raporda yer alan bilgilerle sınırlıdır; kesin suç isnadı kurmadan, kaynak temelli ve ihtiyatlı dil kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi - 2025 Çocuk İş Cinayetleri Raporu",
+        "url": "https://www.isigmeclisi.org/21554-cocuk-isciligi-ile-mucadeleye-2025-yilinda-en-az-94-cocuk-isci-ha"
+      },
+      {
+        "label": "Sendika.org - 2025 çocuk işçi raporu",
+        "url": "https://sendika.org/2026/01/2025te-en-az-94-cocuk-isci-is-cinayetlerinde-yasamini-yitirdi-741703"
+      }
+    ]
+  },
+  {
+    "id": "child-kurye-mehmet-efe-yaman-2025",
+    "category": "child_worker",
+    "name": "Mehmet Efe Yaman",
+    "age": null,
+    "city": "Türkiye / şehir bilgisi araştırılıyor",
+    "date": "2025",
+    "sector": "Moto kurye / hizmet",
+    "status": "MESEM dışı / doğrulanmadı",
+    "shortSummary": "İSİG Meclisi’nin 2025 çocuk işçi ölümleri değerlendirmesinde Mehmet Efe Yaman, moto kurye olarak çalışırken yaşamını yitiren çocuklar arasında anılıyor.",
+    "note": "Bu kayıt çocuk işçi ölümü olarak sınıflandırılmıştır. Kamuya açık kaynaklarda MESEM bağlantısı açık biçimde doğrulanmadığı için MESEM kayıtlarına dahil edilmemiştir.",
+    "detail": [
+      "İSİG Meclisi’nin 2025 çocuk iş cinayetleri raporunda Mehmet Efe Yaman, son yıllarda kitleselleşen moto kurye işinde çalışırken yaşamını yitiren çocuklar arasında sayılıyor.",
+      "Bu kayıt, MESEM bağlantısı açık biçimde gösterilmediği için Çocuk İşçi Kayıtları bölümünde tutulmaktadır. Olayın şehir, tarih ve kaza/soruşturma ayrıntıları için ek kaynak taraması sürdürülmelidir.",
+      "Anlatım, kamuya açık raporda yer alan bilgilerle sınırlıdır; kesin suç isnadı kurmadan, kaynak temelli ve ihtiyatlı dil kullanılmalıdır."
+    ],
+    "sources": [
+      {
+        "label": "İSİG Meclisi - 2025 Çocuk İş Cinayetleri Raporu",
+        "url": "https://www.isigmeclisi.org/21554-cocuk-isciligi-ile-mucadeleye-2025-yilinda-en-az-94-cocuk-isci-ha"
+      },
+      {
+        "label": "Sendika.org - 2025 çocuk işçi raporu",
+        "url": "https://sendika.org/2026/01/2025te-en-az-94-cocuk-isci-is-cinayetlerinde-yasamini-yitirdi-741703"
       }
     ]
   }
